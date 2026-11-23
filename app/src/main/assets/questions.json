@@ -1,0 +1,2202 @@
+[
+  {
+    "subject": "Computer Science",
+    "difficulty": "Easy",
+    "question": "CPU: which answer is correct?",
+    "options": [
+      "Central Processing Unit",
+      "Graphics Processing Unit",
+      "Random Access Memory"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Computer Science",
+    "difficulty": "Medium",
+    "question": "RAM: which answer is correct?",
+    "options": [
+      "Read Access Module",
+      "Rapid Allocation Memory",
+      "Random Access Memory"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Computer Science",
+    "difficulty": "Hard",
+    "question": "HTML: which answer is correct?",
+    "options": [
+      "Hyper Tool Markup Link",
+      "HyperText Markup Language",
+      "High Transfer Machine Language"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Computer Science",
+    "difficulty": "Easy",
+    "question": "HTTP: which answer is correct?",
+    "options": [
+      "HyperText Transfer Protocol",
+      "High Text Transfer Program",
+      "Host Transfer Text Process"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Computer Science",
+    "difficulty": "Medium",
+    "question": "Binary system base: which answer is correct?",
+    "options": [
+      "8",
+      "10",
+      "2"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Computer Science",
+    "difficulty": "Hard",
+    "question": "SQL: which answer is correct?",
+    "options": [
+      "System Query Link",
+      "Structured Query Language",
+      "Sequential Question List"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Computer Science",
+    "difficulty": "Easy",
+    "question": "Java source compiler output: which answer is correct?",
+    "options": [
+      "Bytecode",
+      "Machine-only code",
+      "HTML"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Computer Science",
+    "difficulty": "Medium",
+    "question": "OOP concept hiding data: which answer is correct?",
+    "options": [
+      "Compilation",
+      "Iteration",
+      "Encapsulation"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Computer Science",
+    "difficulty": "Hard",
+    "question": "Data structure FIFO: which answer is correct?",
+    "options": [
+      "Tree",
+      "Queue",
+      "Stack"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Computer Science",
+    "difficulty": "Easy",
+    "question": "Data structure LIFO: which answer is correct?",
+    "options": [
+      "Stack",
+      "Queue",
+      "Graph"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Computer Science",
+    "difficulty": "Medium",
+    "question": "Primary key: which answer is correct?",
+    "options": [
+      "Allows duplicate values only",
+      "Stores images",
+      "Uniquely identifies a row"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Computer Science",
+    "difficulty": "Hard",
+    "question": "IP address purpose: which answer is correct?",
+    "options": [
+      "Runs a compiler",
+      "Identifies a device on a network",
+      "Encrypts a file"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Computer Science",
+    "difficulty": "Easy",
+    "question": "DNS: which answer is correct?",
+    "options": [
+      "Domain Name System",
+      "Data Network Storage",
+      "Digital Number Service"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Computer Science",
+    "difficulty": "Medium",
+    "question": "Operating system example: which answer is correct?",
+    "options": [
+      "HTML",
+      "SQL",
+      "Linux"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Computer Science",
+    "difficulty": "Hard",
+    "question": "Algorithm: which answer is correct?",
+    "options": [
+      "A database row",
+      "A finite sequence of steps",
+      "A physical circuit"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Computer Science",
+    "difficulty": "Easy",
+    "question": "Loop that checks condition first: which answer is correct?",
+    "options": [
+      "while loop",
+      "do-while loop",
+      "switch"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Computer Science",
+    "difficulty": "Medium",
+    "question": "Git: which answer is correct?",
+    "options": [
+      "Web browser",
+      "Database engine",
+      "Version control system"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Computer Science",
+    "difficulty": "Hard",
+    "question": "URL: which answer is correct?",
+    "options": [
+      "User Record Link",
+      "Uniform Resource Locator",
+      "Universal Runtime Language"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Computer Science",
+    "difficulty": "Easy",
+    "question": "RAM is: which answer is correct?",
+    "options": [
+      "Volatile memory",
+      "Permanent optical storage",
+      "A CPU register only"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Computer Science",
+    "difficulty": "Medium",
+    "question": "Firewall: which answer is correct?",
+    "options": [
+      "Compiles Java",
+      "Stores database tables",
+      "Filters network traffic"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Computer Science",
+    "difficulty": "Hard",
+    "question": "Database index: which answer is correct?",
+    "options": [
+      "Changes a password",
+      "Speeds up data retrieval",
+      "Deletes all records"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Computer Science",
+    "difficulty": "Easy",
+    "question": "API: which answer is correct?",
+    "options": [
+      "Application Programming Interface",
+      "Applied Program Internet",
+      "Automated Private Input"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Computer Science",
+    "difficulty": "Medium",
+    "question": "Compiler: which answer is correct?",
+    "options": [
+      "Displays a webpage only",
+      "Stores user photos",
+      "Translates source code"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Computer Science",
+    "difficulty": "Hard",
+    "question": "Recursion: which answer is correct?",
+    "options": [
+      "Variable becomes constant",
+      "Function calls itself",
+      "Loop always runs once"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Computer Science",
+    "difficulty": "Easy",
+    "question": "CSS: which answer is correct?",
+    "options": [
+      "Styles web pages",
+      "Queries SQL tables",
+      "Builds Android APK alone"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Computer Science",
+    "difficulty": "Medium",
+    "question": "JSON: which answer is correct?",
+    "options": [
+      "Java Source Object Network",
+      "Joined System Output Name",
+      "JavaScript Object Notation"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Computer Science",
+    "difficulty": "Hard",
+    "question": "Stack operation adding item: which answer is correct?",
+    "options": [
+      "Dequeue",
+      "Push",
+      "Pop"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Computer Science",
+    "difficulty": "Easy",
+    "question": "Queue operation removing item: which answer is correct?",
+    "options": [
+      "Dequeue",
+      "Push",
+      "Peek only"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Computer Science",
+    "difficulty": "Medium",
+    "question": "IPv4 address length: which answer is correct?",
+    "options": [
+      "64 bits",
+      "128 bits",
+      "32 bits"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Computer Science",
+    "difficulty": "Hard",
+    "question": "HTTPS adds: which answer is correct?",
+    "options": [
+      "More RAM",
+      "Encryption via TLS",
+      "Image compression"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Computer Science",
+    "difficulty": "Easy",
+    "question": "Cloud computing: which answer is correct?",
+    "options": [
+      "On-demand computing resources",
+      "Only local floppy disks",
+      "A programming loop"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Computer Science",
+    "difficulty": "Medium",
+    "question": "Android app package: which answer is correct?",
+    "options": [
+      "JPG",
+      "CSV",
+      "APK"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Computer Science",
+    "difficulty": "Hard",
+    "question": "IDE: which answer is correct?",
+    "options": [
+      "Internal Device Engine",
+      "Integrated Development Environment",
+      "Internet Data Exchange"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Computer Science",
+    "difficulty": "Easy",
+    "question": "Boolean values: which answer is correct?",
+    "options": [
+      "True and false",
+      "0 through 9 only",
+      "Letters A to Z"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Mathematics",
+    "difficulty": "Easy",
+    "question": "12 × 8: which answer is correct?",
+    "options": [
+      "96",
+      "86",
+      "108"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Mathematics",
+    "difficulty": "Medium",
+    "question": "Square root of 144: which answer is correct?",
+    "options": [
+      "14",
+      "16",
+      "12"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Mathematics",
+    "difficulty": "Hard",
+    "question": "Sum of angles in a triangle: which answer is correct?",
+    "options": [
+      "360°",
+      "180°",
+      "90°"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Mathematics",
+    "difficulty": "Easy",
+    "question": "Value of π approximately: which answer is correct?",
+    "options": [
+      "3.1416",
+      "2.718",
+      "1.414"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Mathematics",
+    "difficulty": "Medium",
+    "question": "15% of 200: which answer is correct?",
+    "options": [
+      "25",
+      "35",
+      "30"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Mathematics",
+    "difficulty": "Hard",
+    "question": "Prime number: which answer is correct?",
+    "options": [
+      "27",
+      "13",
+      "21"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Mathematics",
+    "difficulty": "Easy",
+    "question": "Area of rectangle: which answer is correct?",
+    "options": [
+      "Length × width",
+      "2 × length + width",
+      "Length + width"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Mathematics",
+    "difficulty": "Medium",
+    "question": "Perimeter of square: which answer is correct?",
+    "options": [
+      "Side squared",
+      "2 × side",
+      "4 × side"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Mathematics",
+    "difficulty": "Hard",
+    "question": "A right angle: which answer is correct?",
+    "options": [
+      "180°",
+      "90°",
+      "45°"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Mathematics",
+    "difficulty": "Easy",
+    "question": "2 to the power 5: which answer is correct?",
+    "options": [
+      "32",
+      "25",
+      "10"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Mathematics",
+    "difficulty": "Medium",
+    "question": "Median of 3, 7, 9: which answer is correct?",
+    "options": [
+      "3",
+      "9",
+      "7"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Mathematics",
+    "difficulty": "Hard",
+    "question": "Average of 4 and 10: which answer is correct?",
+    "options": [
+      "6",
+      "7",
+      "14"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Mathematics",
+    "difficulty": "Easy",
+    "question": "Roman numeral for 50: which answer is correct?",
+    "options": [
+      "L",
+      "C",
+      "D"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Mathematics",
+    "difficulty": "Medium",
+    "question": "A dozen: which answer is correct?",
+    "options": [
+      "10",
+      "20",
+      "12"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Mathematics",
+    "difficulty": "Hard",
+    "question": "Circumference of circle: which answer is correct?",
+    "options": [
+      "r²",
+      "2πr",
+      "πr²"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Mathematics",
+    "difficulty": "Easy",
+    "question": "Area of circle: which answer is correct?",
+    "options": [
+      "πr²",
+      "2πr",
+      "πd"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Mathematics",
+    "difficulty": "Medium",
+    "question": "Value of 7²: which answer is correct?",
+    "options": [
+      "14",
+      "77",
+      "49"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Mathematics",
+    "difficulty": "Hard",
+    "question": "0.5 as a fraction: which answer is correct?",
+    "options": [
+      "5/2",
+      "1/2",
+      "1/5"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Mathematics",
+    "difficulty": "Easy",
+    "question": "1000 metres: which answer is correct?",
+    "options": [
+      "1 kilometre",
+      "10 kilometres",
+      "100 centimetres"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Mathematics",
+    "difficulty": "Medium",
+    "question": "Angles on a straight line: which answer is correct?",
+    "options": [
+      "90°",
+      "360°",
+      "180°"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Mathematics",
+    "difficulty": "Hard",
+    "question": "Smallest whole number: which answer is correct?",
+    "options": [
+      "-1",
+      "0",
+      "1"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Mathematics",
+    "difficulty": "Easy",
+    "question": "Cube of 3: which answer is correct?",
+    "options": [
+      "27",
+      "9",
+      "6"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Mathematics",
+    "difficulty": "Medium",
+    "question": "6 factorial: which answer is correct?",
+    "options": [
+      "36",
+      "120",
+      "720"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Mathematics",
+    "difficulty": "Hard",
+    "question": "1/4 as percentage: which answer is correct?",
+    "options": [
+      "10%",
+      "25%",
+      "40%"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Mathematics",
+    "difficulty": "Easy",
+    "question": "A dozen dozen: which answer is correct?",
+    "options": [
+      "144",
+      "24",
+      "120"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Mathematics",
+    "difficulty": "Medium",
+    "question": "Binary 10 in decimal: which answer is correct?",
+    "options": [
+      "10",
+      "4",
+      "2"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Mathematics",
+    "difficulty": "Hard",
+    "question": "The x-axis is: which answer is correct?",
+    "options": [
+      "Diagonal",
+      "Horizontal",
+      "Vertical"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Mathematics",
+    "difficulty": "Easy",
+    "question": "A polygon with 5 sides: which answer is correct?",
+    "options": [
+      "Pentagon",
+      "Hexagon",
+      "Octagon"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Mathematics",
+    "difficulty": "Medium",
+    "question": "A polygon with 8 sides: which answer is correct?",
+    "options": [
+      "Pentagon",
+      "Heptagon",
+      "Octagon"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Mathematics",
+    "difficulty": "Hard",
+    "question": "Probability of certain event: which answer is correct?",
+    "options": [
+      "0.5",
+      "1",
+      "0"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Mathematics",
+    "difficulty": "Easy",
+    "question": "Negative × negative: which answer is correct?",
+    "options": [
+      "Positive",
+      "Negative",
+      "Zero"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Mathematics",
+    "difficulty": "Medium",
+    "question": "If x+5=12, x is: which answer is correct?",
+    "options": [
+      "17",
+      "6",
+      "7"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Mathematics",
+    "difficulty": "Hard",
+    "question": "Next prime after 7: which answer is correct?",
+    "options": [
+      "10",
+      "11",
+      "9"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Mathematics",
+    "difficulty": "Easy",
+    "question": "A kilometre in metres: which answer is correct?",
+    "options": [
+      "1000",
+      "100",
+      "10000"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Science",
+    "difficulty": "Easy",
+    "question": "Chemical symbol for water: which answer is correct?",
+    "options": [
+      "H₂O",
+      "CO₂",
+      "O₂"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Science",
+    "difficulty": "Medium",
+    "question": "Planet known as Red Planet: which answer is correct?",
+    "options": [
+      "Venus",
+      "Jupiter",
+      "Mars"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Science",
+    "difficulty": "Hard",
+    "question": "Human adult bones approximately: which answer is correct?",
+    "options": [
+      "306",
+      "206",
+      "106"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Science",
+    "difficulty": "Easy",
+    "question": "Gas plants absorb in photosynthesis: which answer is correct?",
+    "options": [
+      "Carbon dioxide",
+      "Oxygen",
+      "Nitrogen"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Science",
+    "difficulty": "Medium",
+    "question": "Force that pulls objects to Earth: which answer is correct?",
+    "options": [
+      "Friction",
+      "Magnetism",
+      "Gravity"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Science",
+    "difficulty": "Hard",
+    "question": "Boiling point of water at sea level: which answer is correct?",
+    "options": [
+      "50°C",
+      "100°C",
+      "0°C"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Science",
+    "difficulty": "Easy",
+    "question": "Chemical symbol for gold: which answer is correct?",
+    "options": [
+      "Au",
+      "Ag",
+      "Go"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Science",
+    "difficulty": "Medium",
+    "question": "Largest organ of human body: which answer is correct?",
+    "options": [
+      "Liver",
+      "Heart",
+      "Skin"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Science",
+    "difficulty": "Hard",
+    "question": "Earth natural satellite: which answer is correct?",
+    "options": [
+      "Mars",
+      "Moon",
+      "Sun"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Science",
+    "difficulty": "Easy",
+    "question": "Unit of electric current: which answer is correct?",
+    "options": [
+      "Ampere",
+      "Volt",
+      "Watt"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Science",
+    "difficulty": "Medium",
+    "question": "Light travels fastest in: which answer is correct?",
+    "options": [
+      "Water",
+      "Glass",
+      "Vacuum"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Science",
+    "difficulty": "Hard",
+    "question": "pH of neutral solution: which answer is correct?",
+    "options": [
+      "14",
+      "7",
+      "1"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Science",
+    "difficulty": "Easy",
+    "question": "Energy of motion: which answer is correct?",
+    "options": [
+      "Kinetic energy",
+      "Potential energy",
+      "Chemical energy"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Science",
+    "difficulty": "Medium",
+    "question": "The heart pumps: which answer is correct?",
+    "options": [
+      "Air",
+      "Digestive enzymes",
+      "Blood"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Science",
+    "difficulty": "Hard",
+    "question": "The centre of an atom: which answer is correct?",
+    "options": [
+      "Molecule",
+      "Nucleus",
+      "Electron shell"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Science",
+    "difficulty": "Easy",
+    "question": "Vitamin produced with sunlight: which answer is correct?",
+    "options": [
+      "Vitamin D",
+      "Vitamin C",
+      "Vitamin K"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Science",
+    "difficulty": "Medium",
+    "question": "Sound needs a medium: which answer is correct?",
+    "options": [
+      "False",
+      "Only in vacuum",
+      "True"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Science",
+    "difficulty": "Hard",
+    "question": "Largest planet in Solar System: which answer is correct?",
+    "options": [
+      "Mercury",
+      "Jupiter",
+      "Earth"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Science",
+    "difficulty": "Easy",
+    "question": "Chemical symbol for oxygen: which answer is correct?",
+    "options": [
+      "O",
+      "Ox",
+      "Oy"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Science",
+    "difficulty": "Medium",
+    "question": "Mammals breathe using: which answer is correct?",
+    "options": [
+      "Gills",
+      "Spiracles only",
+      "Lungs"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Science",
+    "difficulty": "Hard",
+    "question": "The SI unit of force: which answer is correct?",
+    "options": [
+      "Pascal",
+      "Newton",
+      "Joule"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Science",
+    "difficulty": "Easy",
+    "question": "A magnet has: which answer is correct?",
+    "options": [
+      "North and south poles",
+      "Only north pole",
+      "No poles"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Science",
+    "difficulty": "Medium",
+    "question": "Photosynthesis occurs mainly in: which answer is correct?",
+    "options": [
+      "Mitochondria",
+      "Nucleus",
+      "Chloroplasts"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Science",
+    "difficulty": "Hard",
+    "question": "Earth completes one orbit in: which answer is correct?",
+    "options": [
+      "30 days",
+      "About 365 days",
+      "24 hours"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Science",
+    "difficulty": "Easy",
+    "question": "The nearest star to Earth: which answer is correct?",
+    "options": [
+      "Sun",
+      "Sirius",
+      "Polaris"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Science",
+    "difficulty": "Medium",
+    "question": "Freezing point of water: which answer is correct?",
+    "options": [
+      "100°C",
+      "-100°C",
+      "0°C"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Science",
+    "difficulty": "Hard",
+    "question": "DNA carries: which answer is correct?",
+    "options": [
+      "Electrical current",
+      "Genetic information",
+      "Sound waves"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Science",
+    "difficulty": "Easy",
+    "question": "Which is a renewable source: which answer is correct?",
+    "options": [
+      "Solar energy",
+      "Coal",
+      "Petroleum"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Science",
+    "difficulty": "Medium",
+    "question": "The lens in human eye: which answer is correct?",
+    "options": [
+      "Produces sound",
+      "Pumps blood",
+      "Focuses light on retina"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Science",
+    "difficulty": "Hard",
+    "question": "Rusting requires: which answer is correct?",
+    "options": [
+      "Copper and helium",
+      "Iron, oxygen and moisture",
+      "Gold and nitrogen"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Science",
+    "difficulty": "Easy",
+    "question": "The gas most abundant in air: which answer is correct?",
+    "options": [
+      "Nitrogen",
+      "Oxygen",
+      "Carbon dioxide"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Science",
+    "difficulty": "Medium",
+    "question": "Unit of power: which answer is correct?",
+    "options": [
+      "Newton",
+      "Coulomb",
+      "Watt"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Science",
+    "difficulty": "Hard",
+    "question": "A liquid changing to gas: which answer is correct?",
+    "options": [
+      "Freezing",
+      "Evaporation",
+      "Condensation"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Science",
+    "difficulty": "Easy",
+    "question": "The planet with prominent rings: which answer is correct?",
+    "options": [
+      "Saturn",
+      "Mars",
+      "Venus"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Geography",
+    "difficulty": "Easy",
+    "question": "Largest continent: which answer is correct?",
+    "options": [
+      "Asia",
+      "Africa",
+      "Europe"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Geography",
+    "difficulty": "Medium",
+    "question": "Largest ocean: which answer is correct?",
+    "options": [
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Pacific Ocean"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Geography",
+    "difficulty": "Hard",
+    "question": "Capital of Japan: which answer is correct?",
+    "options": [
+      "Osaka",
+      "Tokyo",
+      "Kyoto"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Geography",
+    "difficulty": "Easy",
+    "question": "Capital of Australia: which answer is correct?",
+    "options": [
+      "Canberra",
+      "Sydney",
+      "Melbourne"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Geography",
+    "difficulty": "Medium",
+    "question": "The Equator divides Earth into: which answer is correct?",
+    "options": [
+      "Eastern and Western only",
+      "Land and sea",
+      "Northern and Southern hemispheres"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Geography",
+    "difficulty": "Hard",
+    "question": "Highest mountain above sea level: which answer is correct?",
+    "options": [
+      "Kilimanjaro",
+      "Mount Everest",
+      "K2"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Geography",
+    "difficulty": "Easy",
+    "question": "Largest hot desert: which answer is correct?",
+    "options": [
+      "Sahara",
+      "Gobi",
+      "Kalahari"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Geography",
+    "difficulty": "Medium",
+    "question": "India’s capital: which answer is correct?",
+    "options": [
+      "Mumbai",
+      "Kolkata",
+      "New Delhi"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Geography",
+    "difficulty": "Hard",
+    "question": "River flowing through Egypt: which answer is correct?",
+    "options": [
+      "Danube",
+      "Nile",
+      "Amazon"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Geography",
+    "difficulty": "Easy",
+    "question": "Smallest continent: which answer is correct?",
+    "options": [
+      "Australia",
+      "Europe",
+      "Antarctica"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Geography",
+    "difficulty": "Medium",
+    "question": "The Earth is approximately: which answer is correct?",
+    "options": [
+      "Flat",
+      "Cube-shaped",
+      "Spherical"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Geography",
+    "difficulty": "Hard",
+    "question": "Prime Meridian passes through: which answer is correct?",
+    "options": [
+      "Tokyo",
+      "Greenwich",
+      "Delhi"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Geography",
+    "difficulty": "Easy",
+    "question": "Capital of France: which answer is correct?",
+    "options": [
+      "Paris",
+      "Rome",
+      "Madrid"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Geography",
+    "difficulty": "Medium",
+    "question": "Capital of Canada: which answer is correct?",
+    "options": [
+      "Toronto",
+      "Vancouver",
+      "Ottawa"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Geography",
+    "difficulty": "Hard",
+    "question": "Country shaped like a boot: which answer is correct?",
+    "options": [
+      "Portugal",
+      "Italy",
+      "Norway"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Geography",
+    "difficulty": "Easy",
+    "question": "Largest country by area: which answer is correct?",
+    "options": [
+      "Russia",
+      "China",
+      "Canada"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Geography",
+    "difficulty": "Medium",
+    "question": "Mount Kilimanjaro is in: which answer is correct?",
+    "options": [
+      "Kenya",
+      "Nepal",
+      "Tanzania"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Geography",
+    "difficulty": "Hard",
+    "question": "The Great Barrier Reef is near: which answer is correct?",
+    "options": [
+      "Mexico",
+      "Australia",
+      "India"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Geography",
+    "difficulty": "Easy",
+    "question": "Capital of Karnataka: which answer is correct?",
+    "options": [
+      "Bengaluru",
+      "Mysuru",
+      "Hubballi"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Geography",
+    "difficulty": "Medium",
+    "question": "The Thar Desert is mainly in: which answer is correct?",
+    "options": [
+      "China and Japan",
+      "Brazil and Peru",
+      "India and Pakistan"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Geography",
+    "difficulty": "Hard",
+    "question": "The Ganges flows into: which answer is correct?",
+    "options": [
+      "Red Sea",
+      "Bay of Bengal",
+      "Arabian Sea"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Geography",
+    "difficulty": "Easy",
+    "question": "Capital of Nepal: which answer is correct?",
+    "options": [
+      "Kathmandu",
+      "Pokhara",
+      "Lalitpur"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Geography",
+    "difficulty": "Medium",
+    "question": "Capital of Sri Lanka (administrative): which answer is correct?",
+    "options": [
+      "Colombo only",
+      "Kandy",
+      "Sri Jayawardenepura Kotte"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Geography",
+    "difficulty": "Hard",
+    "question": "The Andes are in: which answer is correct?",
+    "options": [
+      "Europe",
+      "South America",
+      "Africa"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Geography",
+    "difficulty": "Easy",
+    "question": "The Alps are in: which answer is correct?",
+    "options": [
+      "Europe",
+      "Australia",
+      "North America"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Geography",
+    "difficulty": "Medium",
+    "question": "The Sahara is in: which answer is correct?",
+    "options": [
+      "Asia",
+      "South America",
+      "Africa"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Geography",
+    "difficulty": "Hard",
+    "question": "The Dead Sea is known for: which answer is correct?",
+    "options": [
+      "Being the deepest lake",
+      "Very high salinity",
+      "Fresh water"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Geography",
+    "difficulty": "Easy",
+    "question": "The Indian Ocean lies south of: which answer is correct?",
+    "options": [
+      "India",
+      "Canada",
+      "Russia"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Geography",
+    "difficulty": "Medium",
+    "question": "A map scale shows: which answer is correct?",
+    "options": [
+      "Weather forecast",
+      "Population only",
+      "Relationship of map distance to real distance"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Geography",
+    "difficulty": "Hard",
+    "question": "A peninsula is surrounded by water on: which answer is correct?",
+    "options": [
+      "All sides",
+      "Three sides",
+      "One side"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Geography",
+    "difficulty": "Easy",
+    "question": "An archipelago is: which answer is correct?",
+    "options": [
+      "A group of islands",
+      "A mountain range",
+      "A river delta"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Geography",
+    "difficulty": "Medium",
+    "question": "Capital of Brazil: which answer is correct?",
+    "options": [
+      "Rio de Janeiro",
+      "São Paulo",
+      "Brasília"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Geography",
+    "difficulty": "Hard",
+    "question": "Capital of Germany: which answer is correct?",
+    "options": [
+      "Hamburg",
+      "Berlin",
+      "Munich"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Geography",
+    "difficulty": "Easy",
+    "question": "Capital of South Korea: which answer is correct?",
+    "options": [
+      "Seoul",
+      "Busan",
+      "Incheon"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "History",
+    "difficulty": "Easy",
+    "question": "The Taj Mahal was built by: which answer is correct?",
+    "options": [
+      "Shah Jahan",
+      "Akbar",
+      "Aurangzeb"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "History",
+    "difficulty": "Medium",
+    "question": "India became independent in: which answer is correct?",
+    "options": [
+      "1950",
+      "1942",
+      "1947"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "History",
+    "difficulty": "Hard",
+    "question": "The French Revolution began in: which answer is correct?",
+    "options": [
+      "1815",
+      "1789",
+      "1776"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "History",
+    "difficulty": "Easy",
+    "question": "The first man on the Moon: which answer is correct?",
+    "options": [
+      "Neil Armstrong",
+      "Yuri Gagarin",
+      "Buzz Aldrin"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "History",
+    "difficulty": "Medium",
+    "question": "The ancient pyramids are in: which answer is correct?",
+    "options": [
+      "Greece",
+      "Mexico",
+      "Egypt"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "History",
+    "difficulty": "Hard",
+    "question": "The Indus Valley civilization included: which answer is correct?",
+    "options": [
+      "Athens",
+      "Harappa",
+      "Rome"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "History",
+    "difficulty": "Easy",
+    "question": "Ashoka belonged to: which answer is correct?",
+    "options": [
+      "Maurya dynasty",
+      "Gupta dynasty",
+      "Chola dynasty"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "History",
+    "difficulty": "Medium",
+    "question": "The Magna Carta was signed in: which answer is correct?",
+    "options": [
+      "1492",
+      "1776",
+      "1215"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "History",
+    "difficulty": "Hard",
+    "question": "World War II ended in: which answer is correct?",
+    "options": [
+      "1918",
+      "1945",
+      "1939"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "History",
+    "difficulty": "Easy",
+    "question": "The first President of the USA: which answer is correct?",
+    "options": [
+      "George Washington",
+      "Abraham Lincoln",
+      "Thomas Jefferson"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "History",
+    "difficulty": "Medium",
+    "question": "The Renaissance began in: which answer is correct?",
+    "options": [
+      "China",
+      "India",
+      "Italy"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "History",
+    "difficulty": "Hard",
+    "question": "The printing press in Europe is associated with: which answer is correct?",
+    "options": [
+      "Galileo",
+      "Johannes Gutenberg",
+      "Isaac Newton"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "History",
+    "difficulty": "Easy",
+    "question": "The Great Wall is in: which answer is correct?",
+    "options": [
+      "China",
+      "India",
+      "Japan"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "History",
+    "difficulty": "Medium",
+    "question": "The Dandi March was led by: which answer is correct?",
+    "options": [
+      "Subhas Chandra Bose",
+      "Jawaharlal Nehru",
+      "Mahatma Gandhi"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "History",
+    "difficulty": "Hard",
+    "question": "The Quit India Movement began in: which answer is correct?",
+    "options": [
+      "1947",
+      "1942",
+      "1930"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "History",
+    "difficulty": "Easy",
+    "question": "The Battle of Plassey took place in: which answer is correct?",
+    "options": [
+      "1757",
+      "1857",
+      "1526"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "History",
+    "difficulty": "Medium",
+    "question": "The first Mughal emperor in India: which answer is correct?",
+    "options": [
+      "Akbar",
+      "Humayun",
+      "Babur"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "History",
+    "difficulty": "Hard",
+    "question": "The Gupta period is often called: which answer is correct?",
+    "options": [
+      "Modern Age",
+      "Golden Age of India",
+      "Iron Age of Europe"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "History",
+    "difficulty": "Easy",
+    "question": "The American Declaration of Independence: which answer is correct?",
+    "options": [
+      "1776",
+      "1789",
+      "1812"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "History",
+    "difficulty": "Medium",
+    "question": "The Berlin Wall fell in: which answer is correct?",
+    "options": [
+      "1979",
+      "1999",
+      "1989"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "History",
+    "difficulty": "Hard",
+    "question": "The Olympic Games originated in: which answer is correct?",
+    "options": [
+      "Egypt",
+      "Ancient Greece",
+      "Ancient Rome"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "History",
+    "difficulty": "Easy",
+    "question": "The Harappan civilization was part of: which answer is correct?",
+    "options": [
+      "Indus Valley civilization",
+      "Mesopotamia only",
+      "Mayan civilization"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "History",
+    "difficulty": "Medium",
+    "question": "The first Prime Minister of India: which answer is correct?",
+    "options": [
+      "Sardar Patel",
+      "Rajendra Prasad",
+      "Jawaharlal Nehru"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "History",
+    "difficulty": "Hard",
+    "question": "The Constitution of India came into effect: which answer is correct?",
+    "options": [
+      "2 October 1949",
+      "26 January 1950",
+      "15 August 1947"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "History",
+    "difficulty": "Easy",
+    "question": "The 1857 uprising in India is also called: which answer is correct?",
+    "options": [
+      "First War of Independence",
+      "Civil Disobedience Movement",
+      "Swadeshi Movement"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "History",
+    "difficulty": "Medium",
+    "question": "The Chola dynasty was prominent in: which answer is correct?",
+    "options": [
+      "North Africa",
+      "Central Europe",
+      "South India"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "History",
+    "difficulty": "Hard",
+    "question": "The founder of Buddhism: which answer is correct?",
+    "options": [
+      "Ashoka",
+      "Siddhartha Gautama",
+      "Mahavira"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "History",
+    "difficulty": "Easy",
+    "question": "The founder of Sikhism: which answer is correct?",
+    "options": [
+      "Guru Nanak",
+      "Guru Gobind Singh",
+      "Kabir"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "History",
+    "difficulty": "Medium",
+    "question": "The Suez Canal opened in: which answer is correct?",
+    "options": [
+      "1914",
+      "1945",
+      "1869"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "History",
+    "difficulty": "Hard",
+    "question": "The Titanic sank in: which answer is correct?",
+    "options": [
+      "1920",
+      "1912",
+      "1905"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "History",
+    "difficulty": "Easy",
+    "question": "The first World War ended in: which answer is correct?",
+    "options": [
+      "1918",
+      "1914",
+      "1939"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "History",
+    "difficulty": "Medium",
+    "question": "The ancient city of Rome is in: which answer is correct?",
+    "options": [
+      "Spain",
+      "Turkey",
+      "Italy"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "History",
+    "difficulty": "Hard",
+    "question": "The first Indian satellite: which answer is correct?",
+    "options": [
+      "Rohini only",
+      "Aryabhata",
+      "INSAT-1A"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "History",
+    "difficulty": "Easy",
+    "question": "The Jallianwala Bagh massacre occurred in: which answer is correct?",
+    "options": [
+      "1919",
+      "1905",
+      "1930"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "English",
+    "difficulty": "Easy",
+    "question": "Synonym of “rapid”: which answer is correct?",
+    "options": [
+      "Fast",
+      "Slow",
+      "Late"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "English",
+    "difficulty": "Medium",
+    "question": "Antonym of “ancient”: which answer is correct?",
+    "options": [
+      "Old",
+      "Historic",
+      "Modern"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "English",
+    "difficulty": "Hard",
+    "question": "Plural of “child”: which answer is correct?",
+    "options": [
+      "Childrens",
+      "Children",
+      "Childs"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "English",
+    "difficulty": "Easy",
+    "question": "Past tense of “go”: which answer is correct?",
+    "options": [
+      "Went",
+      "Goed",
+      "Gone"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "English",
+    "difficulty": "Medium",
+    "question": "A noun names: which answer is correct?",
+    "options": [
+      "An action only",
+      "A describing word",
+      "A person, place, thing or idea"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "English",
+    "difficulty": "Hard",
+    "question": "An adjective describes: which answer is correct?",
+    "options": [
+      "A punctuation mark",
+      "A noun or pronoun",
+      "A verb only"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "English",
+    "difficulty": "Easy",
+    "question": "An adverb often modifies: which answer is correct?",
+    "options": [
+      "A verb, adjective or adverb",
+      "A noun only",
+      "A pronoun only"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "English",
+    "difficulty": "Medium",
+    "question": "Correct article: ___ apple: which answer is correct?",
+    "options": [
+      "A",
+      "The only",
+      "An"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "English",
+    "difficulty": "Hard",
+    "question": "“Their” indicates: which answer is correct?",
+    "options": [
+      "Time",
+      "Possession",
+      "Location"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "English",
+    "difficulty": "Easy",
+    "question": "A sentence should begin with: which answer is correct?",
+    "options": [
+      "Capital letter",
+      "Comma",
+      "Semicolon"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "English",
+    "difficulty": "Medium",
+    "question": "Opposite of “generous”: which answer is correct?",
+    "options": [
+      "Kind",
+      "Helpful",
+      "Stingy"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "English",
+    "difficulty": "Hard",
+    "question": "Synonym of “begin”: which answer is correct?",
+    "options": [
+      "Stop",
+      "Start",
+      "Finish"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "English",
+    "difficulty": "Easy",
+    "question": "Correct spelling: which answer is correct?",
+    "options": [
+      "Necessary",
+      "Necesary",
+      "Neccessary"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "English",
+    "difficulty": "Medium",
+    "question": "The subject of a sentence: which answer is correct?",
+    "options": [
+      "Is always an adjective",
+      "Is punctuation",
+      "Performs or is described by the verb"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "English",
+    "difficulty": "Hard",
+    "question": "A question ends with: which answer is correct?",
+    "options": [
+      "Colon",
+      "Question mark",
+      "Full stop only"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "English",
+    "difficulty": "Easy",
+    "question": "“I have eaten” is: which answer is correct?",
+    "options": [
+      "Present perfect",
+      "Simple past",
+      "Future tense"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "English",
+    "difficulty": "Medium",
+    "question": "A metaphor: which answer is correct?",
+    "options": [
+      "Uses like or as always",
+      "Is a question",
+      "Makes a direct comparison"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "English",
+    "difficulty": "Hard",
+    "question": "A simile often uses: which answer is correct?",
+    "options": [
+      "Only verbs",
+      "Like or as",
+      "Only commas"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "English",
+    "difficulty": "Easy",
+    "question": "Antonym of “expand”: which answer is correct?",
+    "options": [
+      "Contract",
+      "Increase",
+      "Enlarge"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "English",
+    "difficulty": "Medium",
+    "question": "Synonym of “brave”: which answer is correct?",
+    "options": [
+      "Fearful",
+      "Weak",
+      "Courageous"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "English",
+    "difficulty": "Hard",
+    "question": "Correct plural of “mouse”: which answer is correct?",
+    "options": [
+      "Mices",
+      "Mice",
+      "Mouses"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "English",
+    "difficulty": "Easy",
+    "question": "“You’re” means: which answer is correct?",
+    "options": [
+      "You are",
+      "Your",
+      "You were"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "English",
+    "difficulty": "Medium",
+    "question": "“Its” is generally: which answer is correct?",
+    "options": [
+      "Contraction of it is",
+      "Plural of it",
+      "Possessive form"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "English",
+    "difficulty": "Hard",
+    "question": "A verb expresses: which answer is correct?",
+    "options": [
+      "A place only",
+      "Action or state",
+      "A person only"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "English",
+    "difficulty": "Easy",
+    "question": "The word “beautiful” is: which answer is correct?",
+    "options": [
+      "Adjective",
+      "Adverb",
+      "Preposition"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "English",
+    "difficulty": "Medium",
+    "question": "Choose correct: She ___ to school: which answer is correct?",
+    "options": [
+      "Go",
+      "Going",
+      "Goes"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "English",
+    "difficulty": "Hard",
+    "question": "Choose correct: They ___ ready: which answer is correct?",
+    "options": [
+      "Am",
+      "Are",
+      "Is"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "English",
+    "difficulty": "Easy",
+    "question": "A synonym of “silent”: which answer is correct?",
+    "options": [
+      "Quiet",
+      "Noisy",
+      "Loud"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "English",
+    "difficulty": "Medium",
+    "question": "Antonym of “victory”: which answer is correct?",
+    "options": [
+      "Success",
+      "Win",
+      "Defeat"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "English",
+    "difficulty": "Hard",
+    "question": "A paragraph develops: which answer is correct?",
+    "options": [
+      "Only a title",
+      "One main idea",
+      "Many unrelated ideas"
+    ],
+    "answer": 2
+  }
+]
