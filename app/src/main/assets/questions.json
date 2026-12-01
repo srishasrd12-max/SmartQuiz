@@ -1,2202 +1,2162 @@
 [
   {
-    "subject": "Computer Science",
-    "difficulty": "Easy",
-    "question": "CPU: which answer is correct?",
+    "subject": "Data Structures and Algorithms",
+    "difficulty": "Hard",
+    "question": "For an adjacency-list graph, BFS runs in:",
     "options": [
-      "Central Processing Unit",
-      "Graphics Processing Unit",
-      "Random Access Memory"
+      "O(V+E)",
+      "O(E²)",
+      "O(V²) always",
+      "Dequeue"
     ],
     "answer": 1
   },
   {
-    "subject": "Computer Science",
-    "difficulty": "Medium",
-    "question": "RAM: which answer is correct?",
+    "subject": "Database Management Systems",
+    "difficulty": "Easy",
+    "question": "Which SQL function counts rows?",
     "options": [
-      "Read Access Module",
-      "Rapid Allocation Memory",
-      "Random Access Memory"
+      "COUNT()",
+      "AVG()",
+      "SUM()",
+      "Authorization"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Computer Networks",
+    "difficulty": "Easy",
+    "question": "What is the standard port for HTTP?",
+    "options": [
+      "21",
+      "25",
+      "POP3",
+      "80"
+    ],
+    "answer": 4
+  },
+  {
+    "subject": "Operating Systems",
+    "difficulty": "Hard",
+    "question": "Which problem is associated with a critical section?",
+    "options": [
+      "Mutual exclusion",
+      "Syntax analysis",
+      "Indexing",
+      "ROM"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Theory of Computation",
+    "difficulty": "Medium",
+    "question": "A context-free grammar has productions with:",
+    "options": [
+      "Any string on the left",
+      "Two nonterminals on the left",
+      "A single nonterminal on the left",
+      "They have different labels"
     ],
     "answer": 3
   },
   {
-    "subject": "Computer Science",
-    "difficulty": "Hard",
-    "question": "HTML: which answer is correct?",
+    "subject": "Operating Systems",
+    "difficulty": "Medium",
+    "question": "Which memory technique divides processes into fixed-size pages?",
     "options": [
-      "Hyper Tool Markup Link",
-      "HyperText Markup Language",
-      "High Transfer Machine Language"
+      "Segmentation",
+      "Paging",
+      "Spooling",
+      "ROM"
     ],
     "answer": 2
   },
   {
-    "subject": "Computer Science",
-    "difficulty": "Easy",
-    "question": "HTTP: which answer is correct?",
+    "subject": "Database Management Systems",
+    "difficulty": "Medium",
+    "question": "Which property ensures committed data survives failures?",
     "options": [
-      "HyperText Transfer Protocol",
-      "High Text Transfer Program",
-      "Host Transfer Text Process"
+      "Consistency",
+      "Isolation",
+      "Database Management System",
+      "Durability"
     ],
-    "answer": 1
+    "answer": 4
   },
   {
-    "subject": "Computer Science",
-    "difficulty": "Medium",
-    "question": "Binary system base: which answer is correct?",
+    "subject": "Theory of Computation",
+    "difficulty": "Hard",
+    "question": "Which model is equivalent in computational power to a standard Turing machine?",
     "options": [
-      "8",
-      "10",
-      "2"
+      "DFA",
+      "Finite automaton with no memory",
+      "Lambda calculus",
+      "Always halts on every input"
     ],
     "answer": 3
   },
   {
-    "subject": "Computer Science",
-    "difficulty": "Hard",
-    "question": "SQL: which answer is correct?",
+    "subject": "Compiler Design",
+    "difficulty": "Medium",
+    "question": "Which phase emits target assembly or machine instructions?",
     "options": [
-      "System Query Link",
-      "Structured Query Language",
-      "Sequential Question List"
+      "Lexical analysis",
+      "Semantic analysis",
+      "Unique FIRST sets",
+      "Code generation"
+    ],
+    "answer": 4
+  },
+  {
+    "subject": "Theory of Computation",
+    "difficulty": "Medium",
+    "question": "Which machine has a stack as auxiliary memory?",
+    "options": [
+      "Finite-state transducer",
+      "Pushdown automaton",
+      "DFA",
+      "A regular language"
     ],
     "answer": 2
   },
   {
-    "subject": "Computer Science",
-    "difficulty": "Easy",
-    "question": "Java source compiler output: which answer is correct?",
+    "subject": "Compiler Design",
+    "difficulty": "Medium",
+    "question": "What is a DAG used for in compiler optimization?",
     "options": [
-      "Bytecode",
-      "Machine-only code",
-      "HTML"
+      "Store source files",
+      "Schedule network packets",
+      "Bottom-up parser",
+      "Represent dependencies and common subexpressions"
+    ],
+    "answer": 4
+  },
+  {
+    "subject": "Database Management Systems",
+    "difficulty": "Medium",
+    "question": "What is a view?",
+    "options": [
+      "A virtual table based on a query",
+      "A physical copy only",
+      "A transaction log",
+      "Sequential Query Link"
     ],
     "answer": 1
   },
   {
-    "subject": "Computer Science",
-    "difficulty": "Medium",
-    "question": "OOP concept hiding data: which answer is correct?",
+    "subject": "Theory of Computation",
+    "difficulty": "Hard",
+    "question": "A Turing machine tape is typically modeled as:",
     "options": [
-      "Compilation",
-      "Iteration",
-      "Encapsulation"
+      "A queue with fixed size",
+      "A finite stack",
+      "Prove some languages are not regular",
+      "An unbounded tape"
     ],
-    "answer": 3
+    "answer": 4
   },
   {
-    "subject": "Computer Science",
-    "difficulty": "Hard",
-    "question": "Data structure FIFO: which answer is correct?",
+    "subject": "Computer Networks",
+    "difficulty": "Medium",
+    "question": "Which device operates primarily at OSI Layer 2?",
     "options": [
-      "Tree",
+      "Gateway",
+      "Switch",
+      "Router",
+      "IP"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Theory of Computation",
+    "difficulty": "Medium",
+    "question": "Two states of a DFA are equivalent if:",
+    "options": [
+      "No input string distinguishes their acceptance behavior",
+      "They have different labels",
+      "They have no outgoing edges",
+      "ε"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Compiler Design",
+    "difficulty": "Medium",
+    "question": "Which parser constructs a parse tree from root toward leaves?",
+    "options": [
+      "Operator only",
+      "Bottom-up parser",
+      "Undeclared variable use",
+      "Top-down parser"
+    ],
+    "answer": 4
+  },
+  {
+    "subject": "Computer Networks",
+    "difficulty": "Hard",
+    "question": "What is the purpose of the TCP three-way handshake?",
+    "options": [
+      "Close a session",
+      "Resolve a MAC address",
+      "Dedicated circuit for entire session",
+      "Establish a connection"
+    ],
+    "answer": 4
+  },
+  {
+    "subject": "Database Management Systems",
+    "difficulty": "Easy",
+    "question": "What does DBMS stand for?",
+    "options": [
+      "Digital Base Memory Store",
+      "Database Management System",
+      "Data Backup Management System",
+      "Recoverability only"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Database Management Systems",
+    "difficulty": "Medium",
+    "question": "Which index structure is commonly used in databases?",
+    "options": [
       "Queue",
+      "B+ tree",
+      "Stack",
+      "Primary key"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Computer Networks",
+    "difficulty": "Easy",
+    "question": "Which topology connects devices to a central switch?",
+    "options": [
+      "Bus",
+      "Ring",
+      "Star",
+      "Analog broadcast only"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Data Structures and Algorithms",
+    "difficulty": "Medium",
+    "question": "Which data structure is commonly used for BFS?",
+    "options": [
+      "Heap",
+      "Stack",
+      "Backtracking",
+      "Queue"
+    ],
+    "answer": 4
+  },
+  {
+    "subject": "Database Management Systems",
+    "difficulty": "Medium",
+    "question": "Which join returns only matching rows from both tables?",
+    "options": [
+      "LEFT JOIN",
+      "CROSS JOIN",
+      "INNER JOIN",
+      "Compilation error"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Data Structures and Algorithms",
+    "difficulty": "Medium",
+    "question": "Which collision-resolution method stores collided keys in linked lists?",
+    "options": [
+      "Binary search",
+      "Chaining",
+      "Heapify",
+      "Kruskal's"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Operating Systems",
+    "difficulty": "Medium",
+    "question": "A semaphore is primarily used for:",
+    "options": [
+      "File compression",
+      "Process synchronization",
+      "Address translation",
+      "Paging activity"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Operating Systems",
+    "difficulty": "Easy",
+    "question": "Which command-line utility lists files in Linux?",
+    "options": [
+      "pwd",
+      "mkdir",
+      "FIFO",
+      "ls"
+    ],
+    "answer": 4
+  },
+  {
+    "subject": "Data Structures and Algorithms",
+    "difficulty": "Easy",
+    "question": "Which data structure is used in recursion calls?",
+    "options": [
+      "Heap",
+      "Queue",
+      "O(log n)",
       "Stack"
     ],
+    "answer": 4
+  },
+  {
+    "subject": "Theory of Computation",
+    "difficulty": "Hard",
+    "question": "The pumping lemma for CFLs uses how many substrings in its decomposition?",
+    "options": [
+      "Three",
+      "Two",
+      "Type 3",
+      "Five"
+    ],
+    "answer": 4
+  },
+  {
+    "subject": "Operating Systems",
+    "difficulty": "Medium",
+    "question": "Which scheduling algorithm may cause starvation of long jobs?",
+    "options": [
+      "Round Robin",
+      "Shortest Job First",
+      "FCFS",
+      "Syntax analysis"
+    ],
     "answer": 2
   },
   {
-    "subject": "Computer Science",
-    "difficulty": "Easy",
-    "question": "Data structure LIFO: which answer is correct?",
+    "subject": "Database Management Systems",
+    "difficulty": "Hard",
+    "question": "Which operation combines rows from two relations based on a condition?",
     "options": [
+      "Projection",
+      "Rename",
       "Stack",
+      "Join"
+    ],
+    "answer": 4
+  },
+  {
+    "subject": "Operating Systems",
+    "difficulty": "Hard",
+    "question": "The Banker's algorithm is used for:",
+    "options": [
+      "CPU cache mapping",
+      "Deadlock avoidance",
+      "Disk formatting",
+      "close()"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Data Structures and Algorithms",
+    "difficulty": "Medium",
+    "question": "Which data structure is commonly used for DFS?",
+    "options": [
+      "Array only",
       "Queue",
-      "Graph"
+      "Path compression",
+      "Stack"
+    ],
+    "answer": 4
+  },
+  {
+    "subject": "Operating Systems",
+    "difficulty": "Medium",
+    "question": "Which page-replacement algorithm removes the page not used for the longest time in the past?",
+    "options": [
+      "Optimal",
+      "LRU",
+      "FIFO",
+      "Compile source code"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Operating Systems",
+    "difficulty": "Easy",
+    "question": "A process waiting for an event is typically in which state?",
+    "options": [
+      "Blocked",
+      "Running",
+      "Ready",
+      "Compiler"
     ],
     "answer": 1
   },
   {
-    "subject": "Computer Science",
-    "difficulty": "Medium",
-    "question": "Primary key: which answer is correct?",
+    "subject": "Compiler Design",
+    "difficulty": "Easy",
+    "question": "Which compiler phase converts characters into tokens?",
     "options": [
-      "Allows duplicate values only",
-      "Stores images",
-      "Uniquely identifies a row"
+      "Lexical analysis",
+      "Code optimization",
+      "Parsing",
+      "Loading"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Operating Systems",
+    "difficulty": "Easy",
+    "question": "What does GUI stand for?",
+    "options": [
+      "General Utility Input",
+      "Global User Internet",
+      "Graphical User Interface",
+      "Store files permanently"
     ],
     "answer": 3
   },
   {
-    "subject": "Computer Science",
-    "difficulty": "Hard",
-    "question": "IP address purpose: which answer is correct?",
+    "subject": "Database Management Systems",
+    "difficulty": "Easy",
+    "question": "Which SQL command adds a new row?",
     "options": [
-      "Runs a compiler",
-      "Identifies a device on a network",
-      "Encrypts a file"
+      "ALTER",
+      "INSERT",
+      "DROP",
+      "Sequential Query Link"
     ],
     "answer": 2
   },
   {
-    "subject": "Computer Science",
+    "subject": "Operating Systems",
     "difficulty": "Easy",
-    "question": "DNS: which answer is correct?",
+    "question": "Which is a common file-system operation?",
     "options": [
-      "Domain Name System",
-      "Data Network Storage",
-      "Digital Number Service"
+      "Read",
+      "Compile",
+      "Schedule",
+      "Paging"
     ],
     "answer": 1
   },
   {
-    "subject": "Computer Science",
+    "subject": "Theory of Computation",
     "difficulty": "Medium",
-    "question": "Operating system example: which answer is correct?",
+    "question": "A parse tree represents:",
+    "options": [
+      "Memory allocation",
+      "Network routing",
+      "A derivation in a grammar",
+      "States"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Data Structures and Algorithms",
+    "difficulty": "Medium",
+    "question": "Which traversal of a BST produces keys in sorted order?",
+    "options": [
+      "Inorder",
+      "Preorder",
+      "Postorder",
+      "O(V+E)"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Theory of Computation",
+    "difficulty": "Hard",
+    "question": "Which language class is recognized by a deterministic finite automaton?",
+    "options": [
+      "Regular",
+      "Context-sensitive",
+      "Recursively enumerable only",
+      "Only strings of length one"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Compiler Design",
+    "difficulty": "Medium",
+    "question": "Which phase removes redundant computations?",
+    "options": [
+      "Lexical analysis",
+      "Parsing",
+      "Bottom-up parser",
+      "Code optimization"
+    ],
+    "answer": 4
+  },
+  {
+    "subject": "Computer Networks",
+    "difficulty": "Easy",
+    "question": "What does LAN stand for?",
+    "options": [
+      "Linked Analog Network",
+      "Large Access Node",
+      "Local Area Network",
+      "Smaller addresses"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Compiler Design",
+    "difficulty": "Medium",
+    "question": "Which error is detected during lexical analysis?",
+    "options": [
+      "Undeclared variable use",
+      "Type mismatch",
+      "Operator only",
+      "Invalid character sequence"
+    ],
+    "answer": 4
+  },
+  {
+    "subject": "Operating Systems",
+    "difficulty": "Medium",
+    "question": "Thrashing is associated with excessive:",
+    "options": [
+      "CPU arithmetic",
+      "Paging activity",
+      "File naming",
+      "Text editor"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Theory of Computation",
+    "difficulty": "Easy",
+    "question": "Which symbol commonly represents the empty string?",
+    "options": [
+      "Σ",
+      "ε",
+      "∅",
+      "Network routing"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Database Management Systems",
+    "difficulty": "Easy",
+    "question": "What does SQL stand for?",
+    "options": [
+      "Structured Query Language",
+      "Sequential Query Link",
+      "Simple Question Logic",
+      "GROUP BY"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Theory of Computation",
+    "difficulty": "Hard",
+    "question": "Which language is a classic example of a non-regular language?",
+    "options": [
+      "a*b*",
+      "{aⁿbⁿ | n ≥ 0}",
+      "(ab)*",
+      "Kleene star"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Compiler Design",
+    "difficulty": "Easy",
+    "question": "What is a token?",
+    "options": [
+      "A categorized lexical unit",
+      "A grammar tree",
+      "A machine register",
+      "Code generation"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Data Structures and Algorithms",
+    "difficulty": "Hard",
+    "question": "What is the time complexity of building a binary heap from n elements?",
+    "options": [
+      "O(n log n)",
+      "O(log n)",
+      "O(n)",
+      "Graph"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Data Structures and Algorithms",
+    "difficulty": "Hard",
+    "question": "Which sorting algorithm is stable in its standard implementation?",
+    "options": [
+      "Heap sort",
+      "Selection sort",
+      "O(n log n)",
+      "Merge sort"
+    ],
+    "answer": 4
+  },
+  {
+    "subject": "Operating Systems",
+    "difficulty": "Medium",
+    "question": "Which system call commonly creates a new process in Unix-like systems?",
+    "options": [
+      "fork()",
+      "printf()",
+      "close()",
+      "ROM"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Database Management Systems",
+    "difficulty": "Hard",
+    "question": "A decomposition is lossless when joining its projections:",
+    "options": [
+      "Loses tuples",
+      "Reconstructs exactly the original relation",
+      "Always creates duplicates",
+      "Hashing"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Operating Systems",
+    "difficulty": "Hard",
+    "question": "In Unix, which call replaces the current process image?",
+    "options": [
+      "kill()",
+      "wait()",
+      "exec()",
+      "Address translation"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Database Management Systems",
+    "difficulty": "Hard",
+    "question": "A schedule is conflict-serializable if its precedence graph is:",
+    "options": [
+      "Disconnected",
+      "Acyclic",
+      "Complete",
+      "No foreign keys exist"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Database Management Systems",
+    "difficulty": "Hard",
+    "question": "What does a COMMIT statement do?",
+    "options": [
+      "Delete a table",
+      "Undo changes",
+      "Make transaction changes permanent",
+      "Transaction commit or abort"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Database Management Systems",
+    "difficulty": "Hard",
+    "question": "In strict 2PL, exclusive locks are held until:",
+    "options": [
+      "The next read",
+      "Transaction commit or abort",
+      "The first write",
+      "Acyclic"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Database Management Systems",
+    "difficulty": "Hard",
+    "question": "Which normal form addresses transitive dependencies of non-key attributes?",
+    "options": [
+      "2NF",
+      "1NF",
+      "3NF",
+      "Data Backup Management System"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Computer Networks",
+    "difficulty": "Medium",
+    "question": "Which OSI layer provides end-to-end transport services?",
+    "options": [
+      "Physical",
+      "Transport",
+      "Network",
+      "IMAP"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Operating Systems",
+    "difficulty": "Easy",
+    "question": "What is the main role of a scheduler?",
+    "options": [
+      "Compile source code",
+      "Choose a process to run",
+      "Encrypt files",
+      "Formats a disk"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Database Management Systems",
+    "difficulty": "Medium",
+    "question": "A foreign key is used to:",
+    "options": [
+      "Sort rows",
+      "Reference a key in another table",
+      "Encrypt data",
+      "AVG()"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Computer Networks",
+    "difficulty": "Hard",
+    "question": "In CIDR, what does /24 indicate?",
+    "options": [
+      "24 subnets",
+      "24 bits in the network prefix",
+      "24 host devices exactly",
+      "HTTP"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Compiler Design",
+    "difficulty": "Hard",
+    "question": "A grammar is ambiguous if:",
+    "options": [
+      "Every production is recursive",
+      "It has no terminals",
+      "Some string has more than one parse tree",
+      "Loop unrolling"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Computer Networks",
+    "difficulty": "Medium",
+    "question": "What is packet switching?",
+    "options": [
+      "Dedicated circuit for entire session",
+      "Data sent in discrete packets",
+      "Analog broadcast only",
+      "HTTPS"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Operating Systems",
+    "difficulty": "Hard",
+    "question": "Belady's anomaly can occur with which page replacement algorithm?",
+    "options": [
+      "Optimal",
+      "FIFO",
+      "LRU",
+      "SSD"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Compiler Design",
+    "difficulty": "Hard",
+    "question": "Which optimization eliminates assignments whose values are never used?",
+    "options": [
+      "Loop unrolling",
+      "Constant folding",
+      "Regular expression",
+      "Dead-code elimination"
+    ],
+    "answer": 4
+  },
+  {
+    "subject": "Computer Networks",
+    "difficulty": "Easy",
+    "question": "Which layer is responsible for routing in the OSI model?",
+    "options": [
+      "Session",
+      "Transport",
+      "Files to folders",
+      "Network"
+    ],
+    "answer": 4
+  },
+  {
+    "subject": "Computer Networks",
+    "difficulty": "Hard",
+    "question": "Which TCP mechanism controls the rate of data transmission based on network capacity?",
+    "options": [
+      "Congestion control",
+      "Name resolution",
+      "Fragmentation only",
+      "TTL"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Theory of Computation",
+    "difficulty": "Easy",
+    "question": "An alphabet in formal languages is a:",
+    "options": [
+      "Finite non-empty set of symbols",
+      "Set of all programs",
+      "Stack of states",
+      "Lambda calculus"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Computer Networks",
+    "difficulty": "Hard",
+    "question": "Which field helps detect corruption in an Ethernet frame?",
+    "options": [
+      "Frame check sequence",
+      "TTL",
+      "Source port",
+      "Bus"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Compiler Design",
+    "difficulty": "Medium",
+    "question": "What is a basic block?",
+    "options": [
+      "A token list",
+      "A set of unrelated functions",
+      "Loop unrolling",
+      "A sequence with one entry and one exit"
+    ],
+    "answer": 4
+  },
+  {
+    "subject": "Theory of Computation",
+    "difficulty": "Hard",
+    "question": "Which grammar class corresponds to context-sensitive languages?",
+    "options": [
+      "Type 1",
+      "Type 2",
+      "Type 3",
+      "Σ"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Computer Networks",
+    "difficulty": "Easy",
+    "question": "Which address identifies a network interface at the data-link layer?",
+    "options": [
+      "Port number",
+      "IP address",
+      "24 host devices exactly",
+      "MAC address"
+    ],
+    "answer": 4
+  },
+  {
+    "subject": "Compiler Design",
+    "difficulty": "Easy",
+    "question": "What is the main purpose of a compiler?",
+    "options": [
+      "Execute network packets",
+      "Manage database tables",
+      "Network addresses",
+      "Translate source code into target code"
+    ],
+    "answer": 4
+  },
+  {
+    "subject": "Database Management Systems",
+    "difficulty": "Medium",
+    "question": "What does ACID 'A' represent?",
+    "options": [
+      "Authorization",
+      "Availability",
+      "Atomicity",
+      "Reference a key in another table"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Database Management Systems",
+    "difficulty": "Hard",
+    "question": "Which dependency is required for BCNF?",
+    "options": [
+      "Every attribute is prime",
+      "No foreign keys exist",
+      "Every determinant is a superkey",
+      "The first write"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Database Management Systems",
+    "difficulty": "Hard",
+    "question": "Which schedule property prevents cascading aborts?",
+    "options": [
+      "Conflict serializability only",
+      "Strictness",
+      "Recoverability only",
+      "Rename"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Data Structures and Algorithms",
+    "difficulty": "Easy",
+    "question": "Which sorting algorithm repeatedly selects the minimum element?",
+    "options": [
+      "Selection sort",
+      "Merge sort",
+      "Quick sort",
+      "Array"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Data Structures and Algorithms",
+    "difficulty": "Medium",
+    "question": "What is the time complexity of binary search on a sorted array?",
+    "options": [
+      "O(n²)",
+      "O(log n)",
+      "O(n)",
+      "Dijkstra's"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Operating Systems",
+    "difficulty": "Easy",
+    "question": "Which component manages computer hardware resources?",
+    "options": [
+      "Compiler",
+      "Operating system",
+      "Text editor",
+      "ROM"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Data Structures and Algorithms",
+    "difficulty": "Medium",
+    "question": "What is the average time complexity of quicksort?",
+    "options": [
+      "O(n²)",
+      "O(n log n)",
+      "O(log n)",
+      "O(n)"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Operating Systems",
+    "difficulty": "Easy",
+    "question": "Which memory is volatile?",
+    "options": [
+      "RAM",
+      "SSD",
+      "ROM",
+      "Process"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Data Structures and Algorithms",
+    "difficulty": "Medium",
+    "question": "In a min-heap, the root contains the:",
+    "options": [
+      "Largest element",
+      "Newest element",
+      "Smallest element",
+      "Divide and conquer"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Theory of Computation",
+    "difficulty": "Medium",
+    "question": "Which closure property holds for regular languages?",
+    "options": [
+      "Not closed under union",
+      "Not closed under concatenation",
+      "Pushdown store",
+      "Closed under intersection"
+    ],
+    "answer": 4
+  },
+  {
+    "subject": "Database Management Systems",
+    "difficulty": "Easy",
+    "question": "Which constraint prevents NULL values?",
+    "options": [
+      "NOT NULL",
+      "UNIQUE",
+      "DEFAULT",
+      "HAVING"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Compiler Design",
+    "difficulty": "Easy",
+    "question": "What does a symbol table store?",
+    "options": [
+      "Only machine instructions",
+      "Network addresses",
+      "Database rows",
+      "Information about identifiers"
+    ],
+    "answer": 4
+  },
+  {
+    "subject": "Data Structures and Algorithms",
+    "difficulty": "Easy",
+    "question": "Which structure consists of nodes connected by edges?",
+    "options": [
+      "Array",
+      "Graph",
+      "Stack",
+      "Selection sort"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Database Management Systems",
+    "difficulty": "Easy",
+    "question": "A row in a relational table is also called a:",
+    "options": [
+      "Domain",
+      "Schema",
+      "Tuple",
+      "DELETE"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Operating Systems",
+    "difficulty": "Hard",
+    "question": "Which disk scheduling algorithm services requests in one direction before reversing?",
+    "options": [
+      "SCAN",
+      "SSTF",
+      "FCFS",
+      "ls"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Operating Systems",
+    "difficulty": "Easy",
+    "question": "Which device commonly provides secondary storage?",
+    "options": [
+      "Cache",
+      "SSD",
+      "CPU register",
+      "Segmentation"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Computer Networks",
+    "difficulty": "Medium",
+    "question": "Which protocol securely provides remote terminal access?",
+    "options": [
+      "TFTP",
+      "Telnet",
+      "Large Access Node",
+      "SSH"
+    ],
+    "answer": 4
+  },
+  {
+    "subject": "Compiler Design",
+    "difficulty": "Easy",
+    "question": "Which phase checks types and declarations?",
+    "options": [
+      "Semantic analysis",
+      "Loading",
+      "Lexical analysis",
+      "Only synthesized attributes"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Compiler Design",
+    "difficulty": "Easy",
+    "question": "Which notation is commonly used to describe tokens?",
+    "options": [
+      "Binary heaps",
+      "SQL joins",
+      "A grammar with no variables",
+      "Regular expressions"
+    ],
+    "answer": 4
+  },
+  {
+    "subject": "Computer Networks",
+    "difficulty": "Medium",
+    "question": "Which transport protocol is connectionless?",
+    "options": [
+      "SCTP",
+      "UDP",
+      "TCP",
+      "24 bits in the network prefix"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Data Structures and Algorithms",
+    "difficulty": "Easy",
+    "question": "Which data structure follows FIFO?",
+    "options": [
+      "Stack",
+      "Graph",
+      "Divide and conquer",
+      "Queue"
+    ],
+    "answer": 4
+  },
+  {
+    "subject": "Compiler Design",
+    "difficulty": "Hard",
+    "question": "Which compiler phase is most directly responsible for enforcing type compatibility?",
+    "options": [
+      "Code emission",
+      "Lexical analysis",
+      "It has no terminals",
+      "Semantic analysis"
+    ],
+    "answer": 4
+  },
+  {
+    "subject": "Theory of Computation",
+    "difficulty": "Easy",
+    "question": "Which operation combines two languages by choosing a string from either?",
+    "options": [
+      "Concatenation",
+      "Kleene star",
+      "Union",
+      "Regular"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Theory of Computation",
+    "difficulty": "Medium",
+    "question": "Which grammar is in Chomsky Normal Form?",
+    "options": [
+      "A → aB",
+      "A → BCD",
+      "Pushdown automaton",
+      "A → BC or A → a (with allowed start exception)"
+    ],
+    "answer": 4
+  },
+  {
+    "subject": "Theory of Computation",
+    "difficulty": "Easy",
+    "question": "What does NFA stand for?",
+    "options": [
+      "Non-Final Algorithm",
+      "New Finite Array",
+      "A context-free language",
+      "Nondeterministic Finite Automaton"
+    ],
+    "answer": 4
+  },
+  {
+    "subject": "Data Structures and Algorithms",
+    "difficulty": "Medium",
+    "question": "What is the worst-case search time in an unbalanced BST?",
+    "options": [
+      "O(n)",
+      "O(log n)",
+      "O(1)",
+      "Queue"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Theory of Computation",
+    "difficulty": "Easy",
+    "question": "Which automaton can recognize regular languages?",
+    "options": [
+      "Linear bounded automaton only",
+      "Unrestricted grammar only",
+      "Finite automaton",
+      "Strings"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Computer Networks",
+    "difficulty": "Easy",
+    "question": "Which protocol is used to browse secure websites?",
+    "options": [
+      "FTP",
+      "HTTP",
+      "HTTPS",
+      "SCTP"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Database Management Systems",
+    "difficulty": "Medium",
+    "question": "Which clause groups rows with equal values?",
+    "options": [
+      "ORDER BY",
+      "WHERE",
+      "GROUP BY",
+      "Consistency"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Theory of Computation",
+    "difficulty": "Hard",
+    "question": "Which statement is true about decidable languages?",
+    "options": [
+      "A Turing machine halts on every input",
+      "A machine accepts only some inputs and may loop otherwise",
+      "They must be finite",
+      "DFA"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Computer Networks",
+    "difficulty": "Hard",
+    "question": "What does NAT commonly translate?",
+    "options": [
+      "TCP to UDP",
+      "Private and public IP addresses",
+      "Domain names and URLs",
+      "Large Access Node"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Theory of Computation",
+    "difficulty": "Hard",
+    "question": "In a reduction proof, mapping a known undecidable problem to a new problem can show the new problem is:",
+    "options": [
+      "Regular",
+      "Finite",
+      "{aⁿbⁿ | n ≥ 0}",
+      "Undecidable"
+    ],
+    "answer": 4
+  },
+  {
+    "subject": "Data Structures and Algorithms",
+    "difficulty": "Easy",
+    "question": "What is the index of the first element in a typical zero-based array?",
+    "options": [
+      "-1",
+      "1",
+      "O(E log V)",
+      "0"
+    ],
+    "answer": 4
+  },
+  {
+    "subject": "Computer Networks",
+    "difficulty": "Easy",
+    "question": "What does DNS translate?",
+    "options": [
+      "Domain names to IP addresses",
+      "Bits to bytes",
+      "Files to folders",
+      "Ring"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Compiler Design",
+    "difficulty": "Hard",
+    "question": "What is the purpose of backpatching?",
+    "options": [
+      "Resolve forward jumps when target addresses become known",
+      "Remove comments",
+      "Allocate heap memory",
+      "Some string has more than one parse tree"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Database Management Systems",
+    "difficulty": "Hard",
+    "question": "Which anomaly can occur when a fact is redundantly stored?",
+    "options": [
+      "Compilation error",
+      "Deadlock-free execution",
+      "NOT NULL",
+      "Update anomaly"
+    ],
+    "answer": 4
+  },
+  {
+    "subject": "Compiler Design",
+    "difficulty": "Hard",
+    "question": "What does liveness analysis determine?",
+    "options": [
+      "Whether a variable's value may be used later",
+      "Whether a token is valid",
+      "Whether a grammar is regular",
+      "Allocate heap memory"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Computer Networks",
+    "difficulty": "Hard",
+    "question": "Which IPv6 feature removes the need for broadcast?",
+    "options": [
+      "No broadcast; multicast is used",
+      "Built-in NAT",
+      "Smaller addresses",
+      "Name resolution"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Theory of Computation",
+    "difficulty": "Easy",
+    "question": "The Kleene star of a language includes:",
+    "options": [
+      "Only strings of length one",
+      "Zero or more concatenations",
+      "Only the empty set",
+      "Linear bounded automaton only"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Operating Systems",
+    "difficulty": "Medium",
+    "question": "Which condition is necessary for deadlock?",
+    "options": [
+      "High throughput",
+      "Preemption",
+      "Mutual exclusion",
+      "Syntax analysis"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Data Structures and Algorithms",
+    "difficulty": "Easy",
+    "question": "Which data structure stores elements in key-value pairs?",
+    "options": [
+      "Array",
+      "Hash table",
+      "Stack",
+      "1"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Computer Networks",
+    "difficulty": "Easy",
+    "question": "Which device forwards packets between networks?",
+    "options": [
+      "Repeater",
+      "Hub",
+      "80",
+      "Router"
+    ],
+    "answer": 4
+  },
+  {
+    "subject": "Computer Networks",
+    "difficulty": "Medium",
+    "question": "What does a subnet mask identify?",
+    "options": [
+      "Application type",
+      "Network and host portions of an IP address",
+      "Cable length",
+      "24 bits in the network prefix"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Database Management Systems",
+    "difficulty": "Medium",
+    "question": "Which command changes existing rows?",
+    "options": [
+      "UPDATE",
+      "CREATE",
+      "INSERT",
+      "Queue"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Computer Networks",
+    "difficulty": "Medium",
+    "question": "What is the purpose of a default gateway?",
+    "options": [
+      "Store DNS records",
+      "Forward traffic to other networks",
+      "Compress packets",
+      "TTL"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Data Structures and Algorithms",
+    "difficulty": "Hard",
+    "question": "A topological ordering exists only for which graph?",
+    "options": [
+      "Complete graph",
+      "Undirected cyclic graph",
+      "Directed acyclic graph",
+      "Preorder"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Computer Networks",
+    "difficulty": "Hard",
+    "question": "What is the main purpose of TLS?",
+    "options": [
+      "Assign IP addresses",
+      "Route IP packets",
+      "IP",
+      "Provide cryptographic security for communication"
+    ],
+    "answer": 4
+  },
+  {
+    "subject": "Computer Networks",
+    "difficulty": "Easy",
+    "question": "How many bits are in an IPv4 address?",
+    "options": [
+      "32",
+      "128",
+      "64",
+      "POP3"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Compiler Design",
+    "difficulty": "Medium",
+    "question": "Which parsing method is associated with shift-reduce actions?",
+    "options": [
+      "Recursive descent",
+      "LR parsing",
+      "Lexical scanning",
+      "Resolve forward jumps when target addresses become known"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Theory of Computation",
+    "difficulty": "Easy",
+    "question": "A language is a set of:",
+    "options": [
+      "Strings",
+      "States",
+      "Transitions",
+      "Always halts on every input"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Theory of Computation",
+    "difficulty": "Medium",
+    "question": "A regular expression describes:",
+    "options": [
+      "Every possible language",
+      "Only finite languages",
+      "Nondeterministic Finite Automaton",
+      "A regular language"
+    ],
+    "answer": 4
+  },
+  {
+    "subject": "Compiler Design",
+    "difficulty": "Hard",
+    "question": "In a control-flow graph, nodes commonly represent:",
+    "options": [
+      "Individual characters only",
+      "Database rows",
+      "Basic blocks",
+      "Recursive descent only"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Compiler Design",
+    "difficulty": "Easy",
+    "question": "Which phase checks grammatical structure?",
+    "options": [
+      "Linking",
+      "Code generation",
+      "Syntax analysis",
+      "Undeclared variable use"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Theory of Computation",
+    "difficulty": "Medium",
+    "question": "Which automaton recognizes context-free languages?",
+    "options": [
+      "DFA",
+      "Mealy machine",
+      "Finite non-empty set of symbols",
+      "Pushdown automaton"
+    ],
+    "answer": 4
+  },
+  {
+    "subject": "Compiler Design",
+    "difficulty": "Medium",
+    "question": "Which representation uses three-address instructions?",
+    "options": [
+      "Regular expression",
+      "Symbol alphabet",
+      "Intermediate code",
+      "Store source files"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Compiler Design",
+    "difficulty": "Hard",
+    "question": "Which parser family uses LR(1) items with lookahead?",
+    "options": [
+      "LL(1)",
+      "Recursive descent only",
+      "Canonical LR",
+      "Code generation"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Database Management Systems",
+    "difficulty": "Easy",
+    "question": "Which command removes a table definition?",
+    "options": [
+      "UPDATE",
+      "DROP",
+      "DELETE",
+      "Availability"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Data Structures and Algorithms",
+    "difficulty": "Medium",
+    "question": "What is the time complexity of merge sort?",
+    "options": [
+      "O(log n)",
+      "O(n²)",
+      "O(n log n)",
+      "Hash table"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Compiler Design",
+    "difficulty": "Easy",
+    "question": "What does intermediate code provide?",
+    "options": [
+      "A user interface",
+      "A network protocol",
+      "A machine-independent representation",
+      "Regular expression"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Compiler Design",
+    "difficulty": "Medium",
+    "question": "What is left recursion in a grammar?",
+    "options": [
+      "A grammar with no terminals",
+      "A production can derive itself as the leftmost symbol",
+      "A grammar with no variables",
+      "Database rows"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Data Structures and Algorithms",
+    "difficulty": "Hard",
+    "question": "Which algorithmic strategy is used by merge sort?",
+    "options": [
+      "Dynamic programming",
+      "Greedy",
+      "Divide and conquer",
+      "Preorder"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Operating Systems",
+    "difficulty": "Medium",
+    "question": "Which scheduling algorithm uses a fixed time quantum?",
+    "options": [
+      "FCFS",
+      "SJF",
+      "Spooling",
+      "Round Robin"
+    ],
+    "answer": 4
+  },
+  {
+    "subject": "Computer Networks",
+    "difficulty": "Easy",
+    "question": "Which protocol provides reliable, connection-oriented transport?",
+    "options": [
+      "IP",
+      "UDP",
+      "Private and public IP addresses",
+      "TCP"
+    ],
+    "answer": 4
+  },
+  {
+    "subject": "Computer Networks",
+    "difficulty": "Medium",
+    "question": "Which protocol automatically assigns IP configuration?",
+    "options": [
+      "DNS",
+      "SMTP",
+      "24 bits in the network prefix",
+      "DHCP"
+    ],
+    "answer": 4
+  },
+  {
+    "subject": "Database Management Systems",
+    "difficulty": "Easy",
+    "question": "Which SQL command retrieves data?",
+    "options": [
+      "DELETE",
+      "UPDATE",
+      "Update anomaly",
+      "SELECT"
+    ],
+    "answer": 4
+  },
+  {
+    "subject": "Compiler Design",
+    "difficulty": "Hard",
+    "question": "An S-attributed definition uses:",
+    "options": [
+      "Both inherited and synthesized attributes",
+      "Only inherited attributes",
+      "Only synthesized attributes",
+      "Register spilling"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Operating Systems",
+    "difficulty": "Hard",
+    "question": "Which mechanism allows shared memory between processes?",
+    "options": [
+      "Memory mapping",
+      "Round Robin",
+      "Spooling",
+      "RAM"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Data Structures and Algorithms",
+    "difficulty": "Hard",
+    "question": "Which technique is used by a disjoint-set union structure?",
+    "options": [
+      "Backtracking",
+      "Topological sorting",
+      "Path compression",
+      "Complete graph"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Computer Networks",
+    "difficulty": "Hard",
+    "question": "Which algorithm is commonly associated with distance-vector routing?",
+    "options": [
+      "Prim",
+      "Bellman-Ford",
+      "Dijkstra",
+      "Analog broadcast only"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Database Management Systems",
+    "difficulty": "Medium",
+    "question": "Which normal form removes partial functional dependency?",
+    "options": [
+      "2NF",
+      "1NF",
+      "3NF",
+      "Data Backup Management System"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Data Structures and Algorithms",
+    "difficulty": "Hard",
+    "question": "What is the worst-case time complexity of inserting into an AVL tree?",
+    "options": [
+      "O(1)",
+      "O(n)",
+      "O(log n)",
+      "Directed acyclic graph"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Computer Networks",
+    "difficulty": "Medium",
+    "question": "What is the purpose of ARP in IPv4 networks?",
+    "options": [
+      "Encrypt packets",
+      "Assign domain names",
+      "Resolve IP address to MAC address",
+      "64"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Compiler Design",
+    "difficulty": "Easy",
+    "question": "A parser typically produces a:",
+    "options": [
+      "Parse tree or syntax tree",
+      "Page table",
+      "Routing table",
+      "Canonical LR"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Database Management Systems",
+    "difficulty": "Medium",
+    "question": "Which SQL clause filters groups after aggregation?",
+    "options": [
+      "HAVING",
+      "ORDER BY",
+      "WHERE",
+      "Every attribute is prime"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Data Structures and Algorithms",
+    "difficulty": "Easy",
+    "question": "Which operation inserts an item into a stack?",
+    "options": [
+      "Dequeue",
+      "Push",
+      "Pop",
+      "O(V+E)"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Data Structures and Algorithms",
+    "difficulty": "Hard",
+    "question": "What is the amortized time complexity of append in a dynamic array?",
+    "options": [
+      "O(n)",
+      "O(log n)",
+      "O(1)",
+      "Postorder"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Operating Systems",
+    "difficulty": "Hard",
+    "question": "What is the main purpose of a TLB?",
+    "options": [
+      "Schedule processes",
+      "Store files permanently",
+      "Speed up virtual-to-physical address translation",
+      "Ready"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Data Structures and Algorithms",
+    "difficulty": "Easy",
+    "question": "Which operation removes an item from a queue?",
+    "options": [
+      "Dequeue",
+      "Enqueue",
+      "Peek",
+      "O(n²)"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Operating Systems",
+    "difficulty": "Hard",
+    "question": "A monitor is a high-level construct for:",
+    "options": [
+      "Disk partitioning",
+      "File compression",
+      "Synchronization",
+      "Thread only"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Theory of Computation",
+    "difficulty": "Easy",
+    "question": "Which machine has a finite number of states?",
+    "options": [
+      "Turing machine only",
+      "Pushdown store",
+      "Finite automaton",
+      "ε"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Database Management Systems",
+    "difficulty": "Easy",
+    "question": "Which clause filters rows in SQL?",
+    "options": [
+      "GROUP BY",
+      "ORDER BY",
+      "WHERE",
+      "Authorization"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Operating Systems",
+    "difficulty": "Hard",
+    "question": "A system is in a safe state if:",
+    "options": [
+      "A safe completion sequence exists",
+      "No process exists",
+      "All resources are free",
+      "Blocked"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Compiler Design",
+    "difficulty": "Hard",
+    "question": "Which optimization moves loop-invariant expressions outside a loop?",
+    "options": [
+      "Dead-code elimination",
+      "Register spilling",
+      "Loop-invariant code motion",
+      "A categorized lexical unit"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Operating Systems",
+    "difficulty": "Medium",
+    "question": "What is a race condition?",
+    "options": [
+      "Outcome depends on timing of concurrent access",
+      "A disk failure",
+      "A fast CPU",
+      "Memory mapping"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Operating Systems",
+    "difficulty": "Easy",
+    "question": "A program in execution is called a:",
+    "options": [
+      "Process",
+      "Thread only",
+      "File",
+      "Loads a web page"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Computer Networks",
+    "difficulty": "Medium",
+    "question": "Which protocol is used to send email between mail servers?",
+    "options": [
+      "IMAP",
+      "SMTP",
+      "POP3",
+      "Domain names and URLs"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Compiler Design",
+    "difficulty": "Easy",
+    "question": "Which tool is commonly used to generate lexical analyzers?",
+    "options": [
+      "Yacc",
+      "Linker",
+      "Lex",
+      "Execute network packets"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Operating Systems",
+    "difficulty": "Medium",
+    "question": "A context switch occurs when the CPU:",
+    "options": [
+      "Formats a disk",
+      "Changes from one process or thread to another",
+      "Loads a web page",
+      "exec()"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Data Structures and Algorithms",
+    "difficulty": "Hard",
+    "question": "What is the time complexity of Floyd-Warshall?",
+    "options": [
+      "O(E log V)",
+      "O(V²)",
+      "O(1)",
+      "O(V³)"
+    ],
+    "answer": 4
+  },
+  {
+    "subject": "Theory of Computation",
+    "difficulty": "Medium",
+    "question": "Which grammar type generates regular languages?",
+    "options": [
+      "Type 2",
+      "Type 0",
+      "A regular language",
+      "Type 3"
+    ],
+    "answer": 4
+  },
+  {
+    "subject": "Database Management Systems",
+    "difficulty": "Easy",
+    "question": "Which key uniquely identifies each row in a table?",
+    "options": [
+      "Candidate value",
+      "Foreign key",
+      "Primary key",
+      "Database Management System"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Theory of Computation",
+    "difficulty": "Hard",
+    "question": "The halting problem is:",
+    "options": [
+      "Undecidable",
+      "A context-free language",
+      "Regular",
+      "Only the empty set"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Data Structures and Algorithms",
+    "difficulty": "Easy",
+    "question": "Which data structure follows LIFO?",
+    "options": [
+      "Queue",
+      "Stack",
+      "Tree",
+      "Postorder"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Data Structures and Algorithms",
+    "difficulty": "Easy",
+    "question": "Which traversal visits the root before its subtrees?",
+    "options": [
+      "Inorder",
+      "Postorder",
+      "Preorder",
+      "Greedy"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Computer Networks",
+    "difficulty": "Hard",
+    "question": "Which routing protocol uses link-state information?",
+    "options": [
+      "OSPF",
+      "BGP path-vector only",
+      "RIP",
+      "Large Access Node"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Database Management Systems",
+    "difficulty": "Hard",
+    "question": "Which concurrency method orders transactions using logical timestamps?",
+    "options": [
+      "Timestamp ordering",
+      "Hashing",
+      "B+ tree indexing",
+      "The first write"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Computer Networks",
+    "difficulty": "Hard",
+    "question": "Which routing protocol is an inter-domain path-vector protocol?",
+    "options": [
+      "RIP",
+      "OSPF",
+      "IP",
+      "BGP"
+    ],
+    "answer": 4
+  },
+  {
+    "subject": "Theory of Computation",
+    "difficulty": "Hard",
+    "question": "A language is recursively enumerable if a Turing machine:",
+    "options": [
+      "Accepts members, but may not halt on nonmembers",
+      "Always rejects nonmembers immediately",
+      "Always halts on every input",
+      "No input string distinguishes their acceptance behavior"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Compiler Design",
+    "difficulty": "Medium",
+    "question": "What is the purpose of register allocation?",
+    "options": [
+      "Recognize comments",
+      "Assign variables to CPU registers",
+      "Build syntax trees",
+      "Database rows"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Operating Systems",
+    "difficulty": "Hard",
+    "question": "In demand paging, a page is loaded when:",
+    "options": [
+      "The CPU is idle",
+      "The process terminates",
+      "It is first referenced and absent",
+      "close()"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Theory of Computation",
+    "difficulty": "Medium",
+    "question": "The pumping lemma for regular languages is mainly used to:",
+    "options": [
+      "Construct a minimal DFA only",
+      "Prove some languages are not regular",
+      "Count grammar variables",
+      "Pushdown automaton"
+    ],
+    "answer": 2
+  },
+  {
+    "subject": "Data Structures and Algorithms",
+    "difficulty": "Hard",
+    "question": "Which algorithm finds a minimum spanning tree using sorted edges?",
+    "options": [
+      "Kruskal's",
+      "Dijkstra's",
+      "Floyd-Warshall",
+      "Dequeue"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Theory of Computation",
+    "difficulty": "Easy",
+    "question": "What does DFA stand for?",
+    "options": [
+      "Dynamic Function Array",
+      "Direct File Access",
+      "They have no outgoing edges",
+      "Deterministic Finite Automaton"
+    ],
+    "answer": 4
+  },
+  {
+    "subject": "Theory of Computation",
+    "difficulty": "Easy",
+    "question": "In a DFA, each state has how many transitions for each input symbol?",
+    "options": [
+      "Exactly one",
+      "Zero or more",
+      "Exactly two",
+      "Two nonterminals on the left"
+    ],
+    "answer": 1
+  },
+  {
+    "subject": "Compiler Design",
+    "difficulty": "Hard",
+    "question": "Which issue can prevent a grammar from being LL(1)?",
+    "options": [
+      "Unique FIRST sets",
+      "Having terminals",
+      "FIRST/FIRST or FIRST/FOLLOW conflicts",
+      "It has no terminals"
+    ],
+    "answer": 3
+  },
+  {
+    "subject": "Operating Systems",
+    "difficulty": "Easy",
+    "question": "Which is an example of an operating system?",
     "options": [
       "HTML",
       "SQL",
-      "Linux"
+      "Linux",
+      "Text editor"
     ],
     "answer": 3
   },
   {
-    "subject": "Computer Science",
-    "difficulty": "Hard",
-    "question": "Algorithm: which answer is correct?",
-    "options": [
-      "A database row",
-      "A finite sequence of steps",
-      "A physical circuit"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "Computer Science",
-    "difficulty": "Easy",
-    "question": "Loop that checks condition first: which answer is correct?",
-    "options": [
-      "while loop",
-      "do-while loop",
-      "switch"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Computer Science",
+    "subject": "Data Structures and Algorithms",
     "difficulty": "Medium",
-    "question": "Git: which answer is correct?",
+    "question": "Which algorithm finds shortest paths from one source with non-negative edge weights?",
     "options": [
-      "Web browser",
-      "Database engine",
-      "Version control system"
+      "Kruskal's",
+      "Prim's",
+      "Dynamic programming",
+      "Dijkstra's"
     ],
-    "answer": 3
-  },
-  {
-    "subject": "Computer Science",
-    "difficulty": "Hard",
-    "question": "URL: which answer is correct?",
-    "options": [
-      "User Record Link",
-      "Uniform Resource Locator",
-      "Universal Runtime Language"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "Computer Science",
-    "difficulty": "Easy",
-    "question": "RAM is: which answer is correct?",
-    "options": [
-      "Volatile memory",
-      "Permanent optical storage",
-      "A CPU register only"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Computer Science",
-    "difficulty": "Medium",
-    "question": "Firewall: which answer is correct?",
-    "options": [
-      "Compiles Java",
-      "Stores database tables",
-      "Filters network traffic"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "Computer Science",
-    "difficulty": "Hard",
-    "question": "Database index: which answer is correct?",
-    "options": [
-      "Changes a password",
-      "Speeds up data retrieval",
-      "Deletes all records"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "Computer Science",
-    "difficulty": "Easy",
-    "question": "API: which answer is correct?",
-    "options": [
-      "Application Programming Interface",
-      "Applied Program Internet",
-      "Automated Private Input"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Computer Science",
-    "difficulty": "Medium",
-    "question": "Compiler: which answer is correct?",
-    "options": [
-      "Displays a webpage only",
-      "Stores user photos",
-      "Translates source code"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "Computer Science",
-    "difficulty": "Hard",
-    "question": "Recursion: which answer is correct?",
-    "options": [
-      "Variable becomes constant",
-      "Function calls itself",
-      "Loop always runs once"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "Computer Science",
-    "difficulty": "Easy",
-    "question": "CSS: which answer is correct?",
-    "options": [
-      "Styles web pages",
-      "Queries SQL tables",
-      "Builds Android APK alone"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Computer Science",
-    "difficulty": "Medium",
-    "question": "JSON: which answer is correct?",
-    "options": [
-      "Java Source Object Network",
-      "Joined System Output Name",
-      "JavaScript Object Notation"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "Computer Science",
-    "difficulty": "Hard",
-    "question": "Stack operation adding item: which answer is correct?",
-    "options": [
-      "Dequeue",
-      "Push",
-      "Pop"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "Computer Science",
-    "difficulty": "Easy",
-    "question": "Queue operation removing item: which answer is correct?",
-    "options": [
-      "Dequeue",
-      "Push",
-      "Peek only"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Computer Science",
-    "difficulty": "Medium",
-    "question": "IPv4 address length: which answer is correct?",
-    "options": [
-      "64 bits",
-      "128 bits",
-      "32 bits"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "Computer Science",
-    "difficulty": "Hard",
-    "question": "HTTPS adds: which answer is correct?",
-    "options": [
-      "More RAM",
-      "Encryption via TLS",
-      "Image compression"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "Computer Science",
-    "difficulty": "Easy",
-    "question": "Cloud computing: which answer is correct?",
-    "options": [
-      "On-demand computing resources",
-      "Only local floppy disks",
-      "A programming loop"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Computer Science",
-    "difficulty": "Medium",
-    "question": "Android app package: which answer is correct?",
-    "options": [
-      "JPG",
-      "CSV",
-      "APK"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "Computer Science",
-    "difficulty": "Hard",
-    "question": "IDE: which answer is correct?",
-    "options": [
-      "Internal Device Engine",
-      "Integrated Development Environment",
-      "Internet Data Exchange"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "Computer Science",
-    "difficulty": "Easy",
-    "question": "Boolean values: which answer is correct?",
-    "options": [
-      "True and false",
-      "0 through 9 only",
-      "Letters A to Z"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Mathematics",
-    "difficulty": "Easy",
-    "question": "12 × 8: which answer is correct?",
-    "options": [
-      "96",
-      "86",
-      "108"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Mathematics",
-    "difficulty": "Medium",
-    "question": "Square root of 144: which answer is correct?",
-    "options": [
-      "14",
-      "16",
-      "12"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "Mathematics",
-    "difficulty": "Hard",
-    "question": "Sum of angles in a triangle: which answer is correct?",
-    "options": [
-      "360°",
-      "180°",
-      "90°"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "Mathematics",
-    "difficulty": "Easy",
-    "question": "Value of π approximately: which answer is correct?",
-    "options": [
-      "3.1416",
-      "2.718",
-      "1.414"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Mathematics",
-    "difficulty": "Medium",
-    "question": "15% of 200: which answer is correct?",
-    "options": [
-      "25",
-      "35",
-      "30"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "Mathematics",
-    "difficulty": "Hard",
-    "question": "Prime number: which answer is correct?",
-    "options": [
-      "27",
-      "13",
-      "21"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "Mathematics",
-    "difficulty": "Easy",
-    "question": "Area of rectangle: which answer is correct?",
-    "options": [
-      "Length × width",
-      "2 × length + width",
-      "Length + width"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Mathematics",
-    "difficulty": "Medium",
-    "question": "Perimeter of square: which answer is correct?",
-    "options": [
-      "Side squared",
-      "2 × side",
-      "4 × side"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "Mathematics",
-    "difficulty": "Hard",
-    "question": "A right angle: which answer is correct?",
-    "options": [
-      "180°",
-      "90°",
-      "45°"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "Mathematics",
-    "difficulty": "Easy",
-    "question": "2 to the power 5: which answer is correct?",
-    "options": [
-      "32",
-      "25",
-      "10"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Mathematics",
-    "difficulty": "Medium",
-    "question": "Median of 3, 7, 9: which answer is correct?",
-    "options": [
-      "3",
-      "9",
-      "7"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "Mathematics",
-    "difficulty": "Hard",
-    "question": "Average of 4 and 10: which answer is correct?",
-    "options": [
-      "6",
-      "7",
-      "14"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "Mathematics",
-    "difficulty": "Easy",
-    "question": "Roman numeral for 50: which answer is correct?",
-    "options": [
-      "L",
-      "C",
-      "D"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Mathematics",
-    "difficulty": "Medium",
-    "question": "A dozen: which answer is correct?",
-    "options": [
-      "10",
-      "20",
-      "12"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "Mathematics",
-    "difficulty": "Hard",
-    "question": "Circumference of circle: which answer is correct?",
-    "options": [
-      "r²",
-      "2πr",
-      "πr²"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "Mathematics",
-    "difficulty": "Easy",
-    "question": "Area of circle: which answer is correct?",
-    "options": [
-      "πr²",
-      "2πr",
-      "πd"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Mathematics",
-    "difficulty": "Medium",
-    "question": "Value of 7²: which answer is correct?",
-    "options": [
-      "14",
-      "77",
-      "49"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "Mathematics",
-    "difficulty": "Hard",
-    "question": "0.5 as a fraction: which answer is correct?",
-    "options": [
-      "5/2",
-      "1/2",
-      "1/5"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "Mathematics",
-    "difficulty": "Easy",
-    "question": "1000 metres: which answer is correct?",
-    "options": [
-      "1 kilometre",
-      "10 kilometres",
-      "100 centimetres"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Mathematics",
-    "difficulty": "Medium",
-    "question": "Angles on a straight line: which answer is correct?",
-    "options": [
-      "90°",
-      "360°",
-      "180°"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "Mathematics",
-    "difficulty": "Hard",
-    "question": "Smallest whole number: which answer is correct?",
-    "options": [
-      "-1",
-      "0",
-      "1"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "Mathematics",
-    "difficulty": "Easy",
-    "question": "Cube of 3: which answer is correct?",
-    "options": [
-      "27",
-      "9",
-      "6"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Mathematics",
-    "difficulty": "Medium",
-    "question": "6 factorial: which answer is correct?",
-    "options": [
-      "36",
-      "120",
-      "720"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "Mathematics",
-    "difficulty": "Hard",
-    "question": "1/4 as percentage: which answer is correct?",
-    "options": [
-      "10%",
-      "25%",
-      "40%"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "Mathematics",
-    "difficulty": "Easy",
-    "question": "A dozen dozen: which answer is correct?",
-    "options": [
-      "144",
-      "24",
-      "120"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Mathematics",
-    "difficulty": "Medium",
-    "question": "Binary 10 in decimal: which answer is correct?",
-    "options": [
-      "10",
-      "4",
-      "2"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "Mathematics",
-    "difficulty": "Hard",
-    "question": "The x-axis is: which answer is correct?",
-    "options": [
-      "Diagonal",
-      "Horizontal",
-      "Vertical"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "Mathematics",
-    "difficulty": "Easy",
-    "question": "A polygon with 5 sides: which answer is correct?",
-    "options": [
-      "Pentagon",
-      "Hexagon",
-      "Octagon"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Mathematics",
-    "difficulty": "Medium",
-    "question": "A polygon with 8 sides: which answer is correct?",
-    "options": [
-      "Pentagon",
-      "Heptagon",
-      "Octagon"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "Mathematics",
-    "difficulty": "Hard",
-    "question": "Probability of certain event: which answer is correct?",
-    "options": [
-      "0.5",
-      "1",
-      "0"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "Mathematics",
-    "difficulty": "Easy",
-    "question": "Negative × negative: which answer is correct?",
-    "options": [
-      "Positive",
-      "Negative",
-      "Zero"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Mathematics",
-    "difficulty": "Medium",
-    "question": "If x+5=12, x is: which answer is correct?",
-    "options": [
-      "17",
-      "6",
-      "7"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "Mathematics",
-    "difficulty": "Hard",
-    "question": "Next prime after 7: which answer is correct?",
-    "options": [
-      "10",
-      "11",
-      "9"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "Mathematics",
-    "difficulty": "Easy",
-    "question": "A kilometre in metres: which answer is correct?",
-    "options": [
-      "1000",
-      "100",
-      "10000"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Science",
-    "difficulty": "Easy",
-    "question": "Chemical symbol for water: which answer is correct?",
-    "options": [
-      "H₂O",
-      "CO₂",
-      "O₂"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Science",
-    "difficulty": "Medium",
-    "question": "Planet known as Red Planet: which answer is correct?",
-    "options": [
-      "Venus",
-      "Jupiter",
-      "Mars"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "Science",
-    "difficulty": "Hard",
-    "question": "Human adult bones approximately: which answer is correct?",
-    "options": [
-      "306",
-      "206",
-      "106"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "Science",
-    "difficulty": "Easy",
-    "question": "Gas plants absorb in photosynthesis: which answer is correct?",
-    "options": [
-      "Carbon dioxide",
-      "Oxygen",
-      "Nitrogen"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Science",
-    "difficulty": "Medium",
-    "question": "Force that pulls objects to Earth: which answer is correct?",
-    "options": [
-      "Friction",
-      "Magnetism",
-      "Gravity"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "Science",
-    "difficulty": "Hard",
-    "question": "Boiling point of water at sea level: which answer is correct?",
-    "options": [
-      "50°C",
-      "100°C",
-      "0°C"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "Science",
-    "difficulty": "Easy",
-    "question": "Chemical symbol for gold: which answer is correct?",
-    "options": [
-      "Au",
-      "Ag",
-      "Go"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Science",
-    "difficulty": "Medium",
-    "question": "Largest organ of human body: which answer is correct?",
-    "options": [
-      "Liver",
-      "Heart",
-      "Skin"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "Science",
-    "difficulty": "Hard",
-    "question": "Earth natural satellite: which answer is correct?",
-    "options": [
-      "Mars",
-      "Moon",
-      "Sun"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "Science",
-    "difficulty": "Easy",
-    "question": "Unit of electric current: which answer is correct?",
-    "options": [
-      "Ampere",
-      "Volt",
-      "Watt"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Science",
-    "difficulty": "Medium",
-    "question": "Light travels fastest in: which answer is correct?",
-    "options": [
-      "Water",
-      "Glass",
-      "Vacuum"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "Science",
-    "difficulty": "Hard",
-    "question": "pH of neutral solution: which answer is correct?",
-    "options": [
-      "14",
-      "7",
-      "1"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "Science",
-    "difficulty": "Easy",
-    "question": "Energy of motion: which answer is correct?",
-    "options": [
-      "Kinetic energy",
-      "Potential energy",
-      "Chemical energy"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Science",
-    "difficulty": "Medium",
-    "question": "The heart pumps: which answer is correct?",
-    "options": [
-      "Air",
-      "Digestive enzymes",
-      "Blood"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "Science",
-    "difficulty": "Hard",
-    "question": "The centre of an atom: which answer is correct?",
-    "options": [
-      "Molecule",
-      "Nucleus",
-      "Electron shell"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "Science",
-    "difficulty": "Easy",
-    "question": "Vitamin produced with sunlight: which answer is correct?",
-    "options": [
-      "Vitamin D",
-      "Vitamin C",
-      "Vitamin K"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Science",
-    "difficulty": "Medium",
-    "question": "Sound needs a medium: which answer is correct?",
-    "options": [
-      "False",
-      "Only in vacuum",
-      "True"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "Science",
-    "difficulty": "Hard",
-    "question": "Largest planet in Solar System: which answer is correct?",
-    "options": [
-      "Mercury",
-      "Jupiter",
-      "Earth"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "Science",
-    "difficulty": "Easy",
-    "question": "Chemical symbol for oxygen: which answer is correct?",
-    "options": [
-      "O",
-      "Ox",
-      "Oy"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Science",
-    "difficulty": "Medium",
-    "question": "Mammals breathe using: which answer is correct?",
-    "options": [
-      "Gills",
-      "Spiracles only",
-      "Lungs"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "Science",
-    "difficulty": "Hard",
-    "question": "The SI unit of force: which answer is correct?",
-    "options": [
-      "Pascal",
-      "Newton",
-      "Joule"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "Science",
-    "difficulty": "Easy",
-    "question": "A magnet has: which answer is correct?",
-    "options": [
-      "North and south poles",
-      "Only north pole",
-      "No poles"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Science",
-    "difficulty": "Medium",
-    "question": "Photosynthesis occurs mainly in: which answer is correct?",
-    "options": [
-      "Mitochondria",
-      "Nucleus",
-      "Chloroplasts"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "Science",
-    "difficulty": "Hard",
-    "question": "Earth completes one orbit in: which answer is correct?",
-    "options": [
-      "30 days",
-      "About 365 days",
-      "24 hours"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "Science",
-    "difficulty": "Easy",
-    "question": "The nearest star to Earth: which answer is correct?",
-    "options": [
-      "Sun",
-      "Sirius",
-      "Polaris"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Science",
-    "difficulty": "Medium",
-    "question": "Freezing point of water: which answer is correct?",
-    "options": [
-      "100°C",
-      "-100°C",
-      "0°C"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "Science",
-    "difficulty": "Hard",
-    "question": "DNA carries: which answer is correct?",
-    "options": [
-      "Electrical current",
-      "Genetic information",
-      "Sound waves"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "Science",
-    "difficulty": "Easy",
-    "question": "Which is a renewable source: which answer is correct?",
-    "options": [
-      "Solar energy",
-      "Coal",
-      "Petroleum"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Science",
-    "difficulty": "Medium",
-    "question": "The lens in human eye: which answer is correct?",
-    "options": [
-      "Produces sound",
-      "Pumps blood",
-      "Focuses light on retina"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "Science",
-    "difficulty": "Hard",
-    "question": "Rusting requires: which answer is correct?",
-    "options": [
-      "Copper and helium",
-      "Iron, oxygen and moisture",
-      "Gold and nitrogen"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "Science",
-    "difficulty": "Easy",
-    "question": "The gas most abundant in air: which answer is correct?",
-    "options": [
-      "Nitrogen",
-      "Oxygen",
-      "Carbon dioxide"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Science",
-    "difficulty": "Medium",
-    "question": "Unit of power: which answer is correct?",
-    "options": [
-      "Newton",
-      "Coulomb",
-      "Watt"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "Science",
-    "difficulty": "Hard",
-    "question": "A liquid changing to gas: which answer is correct?",
-    "options": [
-      "Freezing",
-      "Evaporation",
-      "Condensation"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "Science",
-    "difficulty": "Easy",
-    "question": "The planet with prominent rings: which answer is correct?",
-    "options": [
-      "Saturn",
-      "Mars",
-      "Venus"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Geography",
-    "difficulty": "Easy",
-    "question": "Largest continent: which answer is correct?",
-    "options": [
-      "Asia",
-      "Africa",
-      "Europe"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Geography",
-    "difficulty": "Medium",
-    "question": "Largest ocean: which answer is correct?",
-    "options": [
-      "Atlantic Ocean",
-      "Indian Ocean",
-      "Pacific Ocean"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "Geography",
-    "difficulty": "Hard",
-    "question": "Capital of Japan: which answer is correct?",
-    "options": [
-      "Osaka",
-      "Tokyo",
-      "Kyoto"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "Geography",
-    "difficulty": "Easy",
-    "question": "Capital of Australia: which answer is correct?",
-    "options": [
-      "Canberra",
-      "Sydney",
-      "Melbourne"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Geography",
-    "difficulty": "Medium",
-    "question": "The Equator divides Earth into: which answer is correct?",
-    "options": [
-      "Eastern and Western only",
-      "Land and sea",
-      "Northern and Southern hemispheres"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "Geography",
-    "difficulty": "Hard",
-    "question": "Highest mountain above sea level: which answer is correct?",
-    "options": [
-      "Kilimanjaro",
-      "Mount Everest",
-      "K2"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "Geography",
-    "difficulty": "Easy",
-    "question": "Largest hot desert: which answer is correct?",
-    "options": [
-      "Sahara",
-      "Gobi",
-      "Kalahari"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Geography",
-    "difficulty": "Medium",
-    "question": "India’s capital: which answer is correct?",
-    "options": [
-      "Mumbai",
-      "Kolkata",
-      "New Delhi"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "Geography",
-    "difficulty": "Hard",
-    "question": "River flowing through Egypt: which answer is correct?",
-    "options": [
-      "Danube",
-      "Nile",
-      "Amazon"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "Geography",
-    "difficulty": "Easy",
-    "question": "Smallest continent: which answer is correct?",
-    "options": [
-      "Australia",
-      "Europe",
-      "Antarctica"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Geography",
-    "difficulty": "Medium",
-    "question": "The Earth is approximately: which answer is correct?",
-    "options": [
-      "Flat",
-      "Cube-shaped",
-      "Spherical"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "Geography",
-    "difficulty": "Hard",
-    "question": "Prime Meridian passes through: which answer is correct?",
-    "options": [
-      "Tokyo",
-      "Greenwich",
-      "Delhi"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "Geography",
-    "difficulty": "Easy",
-    "question": "Capital of France: which answer is correct?",
-    "options": [
-      "Paris",
-      "Rome",
-      "Madrid"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Geography",
-    "difficulty": "Medium",
-    "question": "Capital of Canada: which answer is correct?",
-    "options": [
-      "Toronto",
-      "Vancouver",
-      "Ottawa"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "Geography",
-    "difficulty": "Hard",
-    "question": "Country shaped like a boot: which answer is correct?",
-    "options": [
-      "Portugal",
-      "Italy",
-      "Norway"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "Geography",
-    "difficulty": "Easy",
-    "question": "Largest country by area: which answer is correct?",
-    "options": [
-      "Russia",
-      "China",
-      "Canada"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Geography",
-    "difficulty": "Medium",
-    "question": "Mount Kilimanjaro is in: which answer is correct?",
-    "options": [
-      "Kenya",
-      "Nepal",
-      "Tanzania"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "Geography",
-    "difficulty": "Hard",
-    "question": "The Great Barrier Reef is near: which answer is correct?",
-    "options": [
-      "Mexico",
-      "Australia",
-      "India"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "Geography",
-    "difficulty": "Easy",
-    "question": "Capital of Karnataka: which answer is correct?",
-    "options": [
-      "Bengaluru",
-      "Mysuru",
-      "Hubballi"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Geography",
-    "difficulty": "Medium",
-    "question": "The Thar Desert is mainly in: which answer is correct?",
-    "options": [
-      "China and Japan",
-      "Brazil and Peru",
-      "India and Pakistan"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "Geography",
-    "difficulty": "Hard",
-    "question": "The Ganges flows into: which answer is correct?",
-    "options": [
-      "Red Sea",
-      "Bay of Bengal",
-      "Arabian Sea"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "Geography",
-    "difficulty": "Easy",
-    "question": "Capital of Nepal: which answer is correct?",
-    "options": [
-      "Kathmandu",
-      "Pokhara",
-      "Lalitpur"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Geography",
-    "difficulty": "Medium",
-    "question": "Capital of Sri Lanka (administrative): which answer is correct?",
-    "options": [
-      "Colombo only",
-      "Kandy",
-      "Sri Jayawardenepura Kotte"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "Geography",
-    "difficulty": "Hard",
-    "question": "The Andes are in: which answer is correct?",
-    "options": [
-      "Europe",
-      "South America",
-      "Africa"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "Geography",
-    "difficulty": "Easy",
-    "question": "The Alps are in: which answer is correct?",
-    "options": [
-      "Europe",
-      "Australia",
-      "North America"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Geography",
-    "difficulty": "Medium",
-    "question": "The Sahara is in: which answer is correct?",
-    "options": [
-      "Asia",
-      "South America",
-      "Africa"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "Geography",
-    "difficulty": "Hard",
-    "question": "The Dead Sea is known for: which answer is correct?",
-    "options": [
-      "Being the deepest lake",
-      "Very high salinity",
-      "Fresh water"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "Geography",
-    "difficulty": "Easy",
-    "question": "The Indian Ocean lies south of: which answer is correct?",
-    "options": [
-      "India",
-      "Canada",
-      "Russia"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Geography",
-    "difficulty": "Medium",
-    "question": "A map scale shows: which answer is correct?",
-    "options": [
-      "Weather forecast",
-      "Population only",
-      "Relationship of map distance to real distance"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "Geography",
-    "difficulty": "Hard",
-    "question": "A peninsula is surrounded by water on: which answer is correct?",
-    "options": [
-      "All sides",
-      "Three sides",
-      "One side"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "Geography",
-    "difficulty": "Easy",
-    "question": "An archipelago is: which answer is correct?",
-    "options": [
-      "A group of islands",
-      "A mountain range",
-      "A river delta"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "Geography",
-    "difficulty": "Medium",
-    "question": "Capital of Brazil: which answer is correct?",
-    "options": [
-      "Rio de Janeiro",
-      "São Paulo",
-      "Brasília"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "Geography",
-    "difficulty": "Hard",
-    "question": "Capital of Germany: which answer is correct?",
-    "options": [
-      "Hamburg",
-      "Berlin",
-      "Munich"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "Geography",
-    "difficulty": "Easy",
-    "question": "Capital of South Korea: which answer is correct?",
-    "options": [
-      "Seoul",
-      "Busan",
-      "Incheon"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "History",
-    "difficulty": "Easy",
-    "question": "The Taj Mahal was built by: which answer is correct?",
-    "options": [
-      "Shah Jahan",
-      "Akbar",
-      "Aurangzeb"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "History",
-    "difficulty": "Medium",
-    "question": "India became independent in: which answer is correct?",
-    "options": [
-      "1950",
-      "1942",
-      "1947"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "History",
-    "difficulty": "Hard",
-    "question": "The French Revolution began in: which answer is correct?",
-    "options": [
-      "1815",
-      "1789",
-      "1776"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "History",
-    "difficulty": "Easy",
-    "question": "The first man on the Moon: which answer is correct?",
-    "options": [
-      "Neil Armstrong",
-      "Yuri Gagarin",
-      "Buzz Aldrin"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "History",
-    "difficulty": "Medium",
-    "question": "The ancient pyramids are in: which answer is correct?",
-    "options": [
-      "Greece",
-      "Mexico",
-      "Egypt"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "History",
-    "difficulty": "Hard",
-    "question": "The Indus Valley civilization included: which answer is correct?",
-    "options": [
-      "Athens",
-      "Harappa",
-      "Rome"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "History",
-    "difficulty": "Easy",
-    "question": "Ashoka belonged to: which answer is correct?",
-    "options": [
-      "Maurya dynasty",
-      "Gupta dynasty",
-      "Chola dynasty"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "History",
-    "difficulty": "Medium",
-    "question": "The Magna Carta was signed in: which answer is correct?",
-    "options": [
-      "1492",
-      "1776",
-      "1215"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "History",
-    "difficulty": "Hard",
-    "question": "World War II ended in: which answer is correct?",
-    "options": [
-      "1918",
-      "1945",
-      "1939"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "History",
-    "difficulty": "Easy",
-    "question": "The first President of the USA: which answer is correct?",
-    "options": [
-      "George Washington",
-      "Abraham Lincoln",
-      "Thomas Jefferson"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "History",
-    "difficulty": "Medium",
-    "question": "The Renaissance began in: which answer is correct?",
-    "options": [
-      "China",
-      "India",
-      "Italy"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "History",
-    "difficulty": "Hard",
-    "question": "The printing press in Europe is associated with: which answer is correct?",
-    "options": [
-      "Galileo",
-      "Johannes Gutenberg",
-      "Isaac Newton"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "History",
-    "difficulty": "Easy",
-    "question": "The Great Wall is in: which answer is correct?",
-    "options": [
-      "China",
-      "India",
-      "Japan"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "History",
-    "difficulty": "Medium",
-    "question": "The Dandi March was led by: which answer is correct?",
-    "options": [
-      "Subhas Chandra Bose",
-      "Jawaharlal Nehru",
-      "Mahatma Gandhi"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "History",
-    "difficulty": "Hard",
-    "question": "The Quit India Movement began in: which answer is correct?",
-    "options": [
-      "1947",
-      "1942",
-      "1930"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "History",
-    "difficulty": "Easy",
-    "question": "The Battle of Plassey took place in: which answer is correct?",
-    "options": [
-      "1757",
-      "1857",
-      "1526"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "History",
-    "difficulty": "Medium",
-    "question": "The first Mughal emperor in India: which answer is correct?",
-    "options": [
-      "Akbar",
-      "Humayun",
-      "Babur"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "History",
-    "difficulty": "Hard",
-    "question": "The Gupta period is often called: which answer is correct?",
-    "options": [
-      "Modern Age",
-      "Golden Age of India",
-      "Iron Age of Europe"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "History",
-    "difficulty": "Easy",
-    "question": "The American Declaration of Independence: which answer is correct?",
-    "options": [
-      "1776",
-      "1789",
-      "1812"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "History",
-    "difficulty": "Medium",
-    "question": "The Berlin Wall fell in: which answer is correct?",
-    "options": [
-      "1979",
-      "1999",
-      "1989"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "History",
-    "difficulty": "Hard",
-    "question": "The Olympic Games originated in: which answer is correct?",
-    "options": [
-      "Egypt",
-      "Ancient Greece",
-      "Ancient Rome"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "History",
-    "difficulty": "Easy",
-    "question": "The Harappan civilization was part of: which answer is correct?",
-    "options": [
-      "Indus Valley civilization",
-      "Mesopotamia only",
-      "Mayan civilization"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "History",
-    "difficulty": "Medium",
-    "question": "The first Prime Minister of India: which answer is correct?",
-    "options": [
-      "Sardar Patel",
-      "Rajendra Prasad",
-      "Jawaharlal Nehru"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "History",
-    "difficulty": "Hard",
-    "question": "The Constitution of India came into effect: which answer is correct?",
-    "options": [
-      "2 October 1949",
-      "26 January 1950",
-      "15 August 1947"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "History",
-    "difficulty": "Easy",
-    "question": "The 1857 uprising in India is also called: which answer is correct?",
-    "options": [
-      "First War of Independence",
-      "Civil Disobedience Movement",
-      "Swadeshi Movement"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "History",
-    "difficulty": "Medium",
-    "question": "The Chola dynasty was prominent in: which answer is correct?",
-    "options": [
-      "North Africa",
-      "Central Europe",
-      "South India"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "History",
-    "difficulty": "Hard",
-    "question": "The founder of Buddhism: which answer is correct?",
-    "options": [
-      "Ashoka",
-      "Siddhartha Gautama",
-      "Mahavira"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "History",
-    "difficulty": "Easy",
-    "question": "The founder of Sikhism: which answer is correct?",
-    "options": [
-      "Guru Nanak",
-      "Guru Gobind Singh",
-      "Kabir"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "History",
-    "difficulty": "Medium",
-    "question": "The Suez Canal opened in: which answer is correct?",
-    "options": [
-      "1914",
-      "1945",
-      "1869"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "History",
-    "difficulty": "Hard",
-    "question": "The Titanic sank in: which answer is correct?",
-    "options": [
-      "1920",
-      "1912",
-      "1905"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "History",
-    "difficulty": "Easy",
-    "question": "The first World War ended in: which answer is correct?",
-    "options": [
-      "1918",
-      "1914",
-      "1939"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "History",
-    "difficulty": "Medium",
-    "question": "The ancient city of Rome is in: which answer is correct?",
-    "options": [
-      "Spain",
-      "Turkey",
-      "Italy"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "History",
-    "difficulty": "Hard",
-    "question": "The first Indian satellite: which answer is correct?",
-    "options": [
-      "Rohini only",
-      "Aryabhata",
-      "INSAT-1A"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "History",
-    "difficulty": "Easy",
-    "question": "The Jallianwala Bagh massacre occurred in: which answer is correct?",
-    "options": [
-      "1919",
-      "1905",
-      "1930"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "English",
-    "difficulty": "Easy",
-    "question": "Synonym of “rapid”: which answer is correct?",
-    "options": [
-      "Fast",
-      "Slow",
-      "Late"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "English",
-    "difficulty": "Medium",
-    "question": "Antonym of “ancient”: which answer is correct?",
-    "options": [
-      "Old",
-      "Historic",
-      "Modern"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "English",
-    "difficulty": "Hard",
-    "question": "Plural of “child”: which answer is correct?",
-    "options": [
-      "Childrens",
-      "Children",
-      "Childs"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "English",
-    "difficulty": "Easy",
-    "question": "Past tense of “go”: which answer is correct?",
-    "options": [
-      "Went",
-      "Goed",
-      "Gone"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "English",
-    "difficulty": "Medium",
-    "question": "A noun names: which answer is correct?",
-    "options": [
-      "An action only",
-      "A describing word",
-      "A person, place, thing or idea"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "English",
-    "difficulty": "Hard",
-    "question": "An adjective describes: which answer is correct?",
-    "options": [
-      "A punctuation mark",
-      "A noun or pronoun",
-      "A verb only"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "English",
-    "difficulty": "Easy",
-    "question": "An adverb often modifies: which answer is correct?",
-    "options": [
-      "A verb, adjective or adverb",
-      "A noun only",
-      "A pronoun only"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "English",
-    "difficulty": "Medium",
-    "question": "Correct article: ___ apple: which answer is correct?",
-    "options": [
-      "A",
-      "The only",
-      "An"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "English",
-    "difficulty": "Hard",
-    "question": "“Their” indicates: which answer is correct?",
-    "options": [
-      "Time",
-      "Possession",
-      "Location"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "English",
-    "difficulty": "Easy",
-    "question": "A sentence should begin with: which answer is correct?",
-    "options": [
-      "Capital letter",
-      "Comma",
-      "Semicolon"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "English",
-    "difficulty": "Medium",
-    "question": "Opposite of “generous”: which answer is correct?",
-    "options": [
-      "Kind",
-      "Helpful",
-      "Stingy"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "English",
-    "difficulty": "Hard",
-    "question": "Synonym of “begin”: which answer is correct?",
-    "options": [
-      "Stop",
-      "Start",
-      "Finish"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "English",
-    "difficulty": "Easy",
-    "question": "Correct spelling: which answer is correct?",
-    "options": [
-      "Necessary",
-      "Necesary",
-      "Neccessary"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "English",
-    "difficulty": "Medium",
-    "question": "The subject of a sentence: which answer is correct?",
-    "options": [
-      "Is always an adjective",
-      "Is punctuation",
-      "Performs or is described by the verb"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "English",
-    "difficulty": "Hard",
-    "question": "A question ends with: which answer is correct?",
-    "options": [
-      "Colon",
-      "Question mark",
-      "Full stop only"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "English",
-    "difficulty": "Easy",
-    "question": "“I have eaten” is: which answer is correct?",
-    "options": [
-      "Present perfect",
-      "Simple past",
-      "Future tense"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "English",
-    "difficulty": "Medium",
-    "question": "A metaphor: which answer is correct?",
-    "options": [
-      "Uses like or as always",
-      "Is a question",
-      "Makes a direct comparison"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "English",
-    "difficulty": "Hard",
-    "question": "A simile often uses: which answer is correct?",
-    "options": [
-      "Only verbs",
-      "Like or as",
-      "Only commas"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "English",
-    "difficulty": "Easy",
-    "question": "Antonym of “expand”: which answer is correct?",
-    "options": [
-      "Contract",
-      "Increase",
-      "Enlarge"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "English",
-    "difficulty": "Medium",
-    "question": "Synonym of “brave”: which answer is correct?",
-    "options": [
-      "Fearful",
-      "Weak",
-      "Courageous"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "English",
-    "difficulty": "Hard",
-    "question": "Correct plural of “mouse”: which answer is correct?",
-    "options": [
-      "Mices",
-      "Mice",
-      "Mouses"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "English",
-    "difficulty": "Easy",
-    "question": "“You’re” means: which answer is correct?",
-    "options": [
-      "You are",
-      "Your",
-      "You were"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "English",
-    "difficulty": "Medium",
-    "question": "“Its” is generally: which answer is correct?",
-    "options": [
-      "Contraction of it is",
-      "Plural of it",
-      "Possessive form"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "English",
-    "difficulty": "Hard",
-    "question": "A verb expresses: which answer is correct?",
-    "options": [
-      "A place only",
-      "Action or state",
-      "A person only"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "English",
-    "difficulty": "Easy",
-    "question": "The word “beautiful” is: which answer is correct?",
-    "options": [
-      "Adjective",
-      "Adverb",
-      "Preposition"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "English",
-    "difficulty": "Medium",
-    "question": "Choose correct: She ___ to school: which answer is correct?",
-    "options": [
-      "Go",
-      "Going",
-      "Goes"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "English",
-    "difficulty": "Hard",
-    "question": "Choose correct: They ___ ready: which answer is correct?",
-    "options": [
-      "Am",
-      "Are",
-      "Is"
-    ],
-    "answer": 2
-  },
-  {
-    "subject": "English",
-    "difficulty": "Easy",
-    "question": "A synonym of “silent”: which answer is correct?",
-    "options": [
-      "Quiet",
-      "Noisy",
-      "Loud"
-    ],
-    "answer": 1
-  },
-  {
-    "subject": "English",
-    "difficulty": "Medium",
-    "question": "Antonym of “victory”: which answer is correct?",
-    "options": [
-      "Success",
-      "Win",
-      "Defeat"
-    ],
-    "answer": 3
-  },
-  {
-    "subject": "English",
-    "difficulty": "Hard",
-    "question": "A paragraph develops: which answer is correct?",
-    "options": [
-      "Only a title",
-      "One main idea",
-      "Many unrelated ideas"
-    ],
-    "answer": 2
+    "answer": 4
   }
 ]
